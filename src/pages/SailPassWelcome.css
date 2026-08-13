@@ -1,0 +1,1045 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,300;1,600&family=Montserrat:wght@100;300;800&family=Cinzel:wght@700&family=Space+Mono:wght@700&family=Plus+Jakarta+Sans:wght@700&display=swap');
+
+.sailpass-welcome {
+    min-height: 100vh;
+    background: #000;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Cosmic Singularity Background */
+.singularity-void {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, #001a33 0%, #000 100%);
+    z-index: 0;
+}
+
+.gold-dust-field {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 80% 70%, rgba(255, 215, 0, 0.1) 0%, transparent 20%);
+    animation: drift 20s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+    from {
+        transform: scale(1) rotate(0deg);
+    }
+
+    to {
+        transform: scale(1.2) rotate(5deg);
+    }
+}
+
+.star-grid {
+    position: absolute;
+    inset: -100px;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+    background-size: 80px 80px;
+    transform: perspective(1000px) rotateX(60deg);
+    opacity: 0.3;
+}
+
+/* Staging Architecture */
+.singularity-stage {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    perspective: 2000px;
+}
+
+/* Kinetic Typography */
+.welcome-headline-group {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.elite-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    letter-spacing: 15px;
+    color: #ffd700;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.bebas-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: clamp(40px, 8vw, 100px);
+    line-height: 1;
+    margin: 0;
+    background: linear-gradient(180deg, #fff 30%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.3));
+}
+
+.italic-voyager {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 28px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: -10px;
+}
+
+.hologram-card-stage {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform-style: preserve-3d;
+}
+
+.reflection-beam {
+    position: absolute;
+    width: 200vw;
+    height: 100px;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transform: rotate(-45deg);
+    animation: beam-sweep 4s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes beam-sweep {
+    from {
+        transform: translateX(-100%) rotate(-45deg);
+    }
+
+    to {
+        transform: translateX(100%) rotate(-45deg);
+    }
+}
+
+.sailpass-welcome-static-card {
+    width: 360px;
+    border-radius: 16px;
+    box-shadow:
+        0 0 100px rgba(255, 215, 0, 0.2),
+        0 50px 100px rgba(0, 0, 0, 0.9);
+    position: relative;
+    z-index: 5;
+}
+
+.card-floor-reflection {
+    position: absolute;
+    bottom: -150px;
+    width: 600px;
+    height: 300px;
+    background: radial-gradient(ellipse at center, rgba(255, 215, 0, 0.1) 0%, transparent 70%);
+    transform: rotateX(80deg);
+    z-index: 1;
+}
+
+/* Elite Status Shards */
+.elite-shards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 60px;
+    padding: 0 40px;
+}
+
+.status-shard {
+    position: relative;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+    backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 25px 35px;
+    min-width: 280px;
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    overflow: hidden;
+}
+
+.status-shard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background: #ffd700;
+    transform: scaleY(0);
+    transition: transform 0.4s ease;
+    transform-origin: bottom;
+}
+
+.status-shard:hover::before {
+    transform: scaleY(1);
+}
+
+.status-shard:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 215, 0, 0.3);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+.shard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.shard-rank {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: #ffd700;
+    letter-spacing: 2px;
+}
+
+.shard-icon-silk {
+    color: rgba(255, 215, 0, 0.4);
+    transition: color 0.4s;
+}
+
+.status-shard:hover .shard-icon-silk {
+    color: #ffd700;
+}
+
+.shard-body {
+    text-align: left;
+}
+
+.shard-value {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 54px;
+    line-height: 1;
+    margin-bottom: 5px;
+    background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, 0.5) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.4s;
+}
+
+.status-shard:hover .shard-value {
+    background: linear-gradient(180deg, #fff 0%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.shard-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+}
+
+.status-shard:hover .shard-label {
+    color: #fff;
+}
+
+/* Action Hyperlink */
+.singularity-actions {
+    margin-top: 80px;
+    display: flex;
+    gap: 50px;
+}
+
+.hyper-link {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: #fff;
+    letter-spacing: 4px;
+    position: relative;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.hyper-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #ffd700;
+    transition: width 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.hyper-link:hover::after {
+    width: 100%;
+}
+
+.hyper-link:hover {
+    color: #ffd700;
+}
+
+/* Singularity Entrance */
+.initial-burst {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #fff;
+    border-radius: 50%;
+    z-index: 1000;
+    box-shadow: 0 0 500px 500px #fff;
+    pointer-events: none;
+}
+
+/* Card Entry Effects */
+.impact-ring {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #ffd700;
+    border-radius: 50%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.prism-flare {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 40%, rgba(255, 255, 255, 0.2) 50%, transparent 60%);
+    background-size: 200% 200%;
+    z-index: 6;
+    pointer-events: none;
+    border-radius: 40px;
+}
+
+/* Member Name Overlay System */
+.card-tier-label {
+    position: absolute;
+    bottom: 28%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #ffd700;
+    text-transform: uppercase;
+    opacity: 0.8;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.card-name-overlay {
+    position: absolute;
+    bottom: 25%;
+    left: 59%;
+    /* Shifted right from 50% */
+    transform: translateX(-50%);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 11;
+    white-space: nowrap;
+    /* text-shadow: goldenrod 0px 0px 3px; */
+
+    /* Solid Gold with slight depth */
+    background: linear-gradient(180deg, #fff 0%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+    pointer-events: none;
+}
+
+.card-number-overlay {
+    position: absolute;
+    bottom: 8%;
+    left: 8%;
+    font-family: 'Space Mono', monospace;
+    /* Professional tech-luxury mono */
+    font-size: 11px;
+    /* Reduced slightly to fit long ID */
+    font-weight: 700;
+    letter-spacing: 1px;
+    /* Reduced spacing for ID format */
+    z-index: 10;
+
+    /* Matching Gold Gradient */
+    background: linear-gradient(180deg, #fff 0%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+    pointer-events: none;
+}
+
+/* Cinematic Validity Badge */
+.validity-badge-cinematic {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(255, 215, 0, 0.05);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    border-radius: 4px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+}
+
+.validity-label {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #ffd700;
+    font-weight: 800;
+    margin-bottom: 8px;
+    opacity: 0.8;
+}
+
+.validity-date {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #fff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.card-since-overlay {
+    position: absolute;
+    bottom: 6%;
+    /* Nudged down from 8% */
+    right: 15%;
+    /* Nudged right from 20% */
+    text-align: right;
+    z-index: 10;
+}
+
+.since-label {
+    display: block;
+    font-size: 7px;
+    color: #ffd700;
+    opacity: 0.7;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.since-year {
+    font-size: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    /* Matching Gold Gradient */
+    background: linear-gradient(180deg, #fff 0%, #ffd700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 1024px) {
+    .card-name-overlay {
+        font-size: 14px;
+    }
+
+    .card-number-overlay {
+        font-size: 12px;
+    }
+
+    .card-tier-label {
+        font-size: 9px;
+    }
+
+    .card-since-overlay {
+        right: 15%;
+    }
+
+    .elite-shards-grid {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .status-shard {
+        min-width: 100%;
+        padding: 20px;
+    }
+
+    .shard-value {
+        font-size: 42px;
+    }
+
+    .sailpass-welcome-static-card {
+        width: 90vw;
+    }
+
+    .hologram-card-stage {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .singularity-actions {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile Responsive Styles - Desktop views remain untouched */
+@media (max-width: 768px) {
+    .sailpass-welcome {
+        padding: 20px 16px;
+        min-height: auto;
+    }
+
+    .singularity-stage {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .welcome-headline-group {
+        margin-bottom: 40px;
+    }
+
+    .elite-label {
+        font-size: 11px;
+        letter-spacing: 8px;
+        margin-bottom: 15px;
+    }
+
+    .bebas-title {
+        font-size: clamp(40px, 12vw, 60px);
+        line-height: 0.9;
+    }
+
+    .hologram-card-stage {
+        height: auto;
+        padding: 30px 0;
+    }
+
+    .sailpass-welcome-static-card {
+        width: 85vw;
+        max-width: 400px;
+    }
+
+    .card-floor-reflection {
+        width: 85vw;
+        max-width: 400px;
+        bottom: -100px;
+        height: 200px;
+    }
+
+    .card-name-overlay {
+        font-size: 12px;
+        letter-spacing: 2px;
+        bottom: 24%;
+    }
+
+    .card-number-overlay {
+        font-size: 10px;
+        bottom: 7%;
+        left: 6%;
+    }
+
+    .card-since-overlay {
+        bottom: 5%;
+        right: 18%;
+    }
+
+    .since-year {
+        font-size: 12px;
+    }
+
+    .validity-badge-cinematic {
+        padding: 12px 24px;
+        margin-bottom: 30px;
+    }
+
+    .validity-label {
+        font-size: 9px;
+        letter-spacing: 3px;
+        margin-bottom: 6px;
+    }
+
+    .validity-date {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .elite-shards-grid {
+        flex-direction: row;
+        padding: 0 16px;
+        margin-top: 40px;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .status-shard {
+        min-width: calc(50% - 6px);
+        padding: 14px 16px;
+        flex: 0 1 calc(50% - 6px);
+        max-width: calc(50% - 6px);
+    }
+
+    .shard-header {
+        margin-bottom: 10px;
+    }
+
+    .shard-rank {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .shard-icon-silk {
+        width: 14px;
+        height: 14px;
+    }
+
+    .shard-value {
+        font-size: 32px;
+        margin-bottom: 3px;
+    }
+
+    .shard-label {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .singularity-actions {
+        margin-top: 50px;
+        gap: 12px;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    .hyper-link {
+        font-size: 17px;
+        letter-spacing: 1px;
+        white-space: nowrap;
+        flex: 0 1 auto;
+    }
+
+    .hyper-link svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .download-countdown-overlay {
+        padding: 20px;
+    }
+
+    .countdown-number {
+        font-size: 100px;
+    }
+
+    .countdown-sub {
+        font-size: 10px;
+        letter-spacing: 2px;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    /* Override inline styles for mobile */
+    .singularity-stage>div[style*="marginBottom"] {
+        margin-bottom: 40px !important;
+    }
+
+    .singularity-stage p[style*="fontSize"] {
+        font-size: 12px !important;
+    }
+
+    .singularity-stage>div[style*="marginTop"] {
+        margin-top: 30px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] {
+        font-size: 16px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sailpass-welcome {
+        padding: 16px 12px;
+    }
+
+    .welcome-headline-group {
+        margin-bottom: 30px;
+    }
+
+    .elite-label {
+        font-size: 10px;
+        letter-spacing: 6px;
+        margin-bottom: 12px;
+    }
+
+    .bebas-title {
+        font-size: clamp(32px, 10vw, 48px);
+    }
+
+    .hologram-card-stage {
+        padding: 20px 0;
+    }
+
+    .sailpass-welcome-static-card {
+        width: 90vw;
+        max-width: 350px;
+    }
+
+    .card-floor-reflection {
+        width: 90vw;
+        max-width: 350px;
+        bottom: -80px;
+        height: 160px;
+    }
+
+    .card-name-overlay {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        bottom: 23%;
+    }
+
+    .card-number-overlay {
+        font-size: 9px;
+        bottom: 6%;
+        left: 5%;
+    }
+
+    .card-since-overlay {
+        bottom: 4%;
+        right: 16%;
+    }
+
+    .since-year {
+        font-size: 11px;
+    }
+
+    .validity-badge-cinematic {
+        padding: 10px 20px;
+        margin-bottom: 25px;
+    }
+
+    .validity-label {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .validity-date {
+        font-size: 20px;
+    }
+
+    .elite-shards-grid {
+        flex-direction: row;
+        padding: 0 12px;
+        margin-top: 30px;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .status-shard {
+        min-width: calc(50% - 5px);
+        padding: 12px 14px;
+        flex: 0 1 calc(50% - 5px);
+        max-width: calc(50% - 5px);
+    }
+
+    .shard-header {
+        margin-bottom: 10px;
+    }
+
+    .shard-rank {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .shard-icon-silk {
+        width: 12px;
+        height: 12px;
+    }
+
+    .shard-value {
+        font-size: 28px;
+        margin-bottom: 2px;
+    }
+
+    .shard-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .singularity-actions {
+        margin-top: 40px;
+        gap: 8px;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0 8px;
+    }
+
+    .hyper-link {
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+        flex: 0 1 auto;
+    }
+
+    .hyper-link svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .download-countdown-overlay {
+        padding: 15px;
+    }
+
+    .countdown-number {
+        font-size: 80px;
+    }
+
+    .countdown-sub {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+        padding: 0 8px;
+        text-align: center;
+    }
+
+    /* Override inline styles for mobile */
+    .singularity-stage>div[style*="marginBottom"] {
+        margin-bottom: 30px !important;
+    }
+
+    .singularity-stage p[style*="fontSize"] {
+        font-size: 11px !important;
+    }
+
+    .singularity-stage>div[style*="marginTop"] {
+        margin-top: 25px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] {
+        font-size: 14px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] svg {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    .sailpass-welcome {
+        padding: 14px 10px;
+    }
+
+    .welcome-headline-group {
+        margin-bottom: 25px;
+    }
+
+    .elite-label {
+        font-size: 9px;
+        letter-spacing: 4px;
+    }
+
+    .bebas-title {
+        font-size: clamp(28px, 9vw, 40px);
+    }
+
+    .sailpass-welcome-static-card {
+        width: 92vw;
+        max-width: 320px;
+    }
+
+    .card-floor-reflection {
+        width: 92vw;
+        max-width: 320px;
+        bottom: -70px;
+        height: 140px;
+    }
+
+    .card-name-overlay {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .card-number-overlay {
+        font-size: 8px;
+    }
+
+    .card-since-overlay {
+        bottom: 4%;
+        right: 14%;
+    }
+
+    .since-year {
+        font-size: 10px;
+    }
+
+    .validity-badge-cinematic {
+        padding: 8px 16px;
+    }
+
+    .validity-label {
+        font-size: 7px;
+    }
+
+    .validity-date {
+        font-size: 18px;
+    }
+
+    .elite-shards-grid {
+        flex-direction: row;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    .status-shard {
+        min-width: calc(50% - 4px);
+        padding: 10px 12px;
+        flex: 0 1 calc(50% - 4px);
+        max-width: calc(50% - 4px);
+    }
+
+    .shard-header {
+        margin-bottom: 8px;
+    }
+
+    .shard-rank {
+        font-size: 7px;
+        letter-spacing: 0.5px;
+    }
+
+    .shard-icon-silk {
+        width: 11px;
+        height: 11px;
+    }
+
+    .shard-value {
+        font-size: 24px;
+        margin-bottom: 2px;
+    }
+
+    .shard-label {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .singularity-actions {
+        gap: 6px;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0 6px;
+    }
+
+    .hyper-link {
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+        flex: 0 1 auto;
+    }
+
+    .hyper-link svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .download-countdown-overlay {
+        padding: 10px;
+    }
+
+    .countdown-number {
+        font-size: 60px;
+    }
+
+    .countdown-sub {
+        font-size: 8px;
+        letter-spacing: 1px;
+        padding: 0 6px;
+        text-align: center;
+    }
+
+    /* Override inline styles for mobile */
+    .singularity-stage>div[style*="marginBottom"] {
+        margin-bottom: 25px !important;
+    }
+
+    .singularity-stage p[style*="fontSize"] {
+        font-size: 10px !important;
+    }
+
+    .singularity-stage>div[style*="marginTop"] {
+        margin-top: 20px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] {
+        font-size: 13px !important;
+    }
+
+    .singularity-stage .hyper-link[style*="fontSize"] svg {
+        width: 11px;
+        height: 11px;
+    }
+}
+
+/* Download Countdown Overlay */
+.download-countdown-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(20px);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.countdown-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 180px;
+    color: #ffd700;
+    text-shadow: 0 0 50px rgba(255, 215, 0, 0.5);
+    line-height: 1;
+}
+
+.countdown-sub {
+    font-family: 'Space Mono', monospace;
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: rgba(255, 215, 0, 0.6);
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0 20px;
+}

@@ -1,0 +1,111 @@
+.admin-itinerary-ratings-page {
+    padding: 10px 4px;
+}
+
+.air-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #0f172a;
+}
+
+.air-header p {
+    margin-top: 6px;
+    color: #64748b;
+}
+
+.air-controls {
+    margin: 18px 0;
+}
+
+.air-search-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    min-width: 320px;
+    background: #fff;
+}
+
+.air-search-wrap input {
+    border: 0;
+    outline: none;
+    width: 100%;
+    font-size: 0.94rem;
+}
+
+.air-loading,
+.air-empty {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    color: #64748b;
+}
+
+.air-table-wrap {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: auto;
+}
+
+.air-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.air-table th,
+.air-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #edf2f7;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.air-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.air-itinerary-name {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.air-itinerary-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.air-itinerary-link:hover .air-itinerary-name {
+    color: #0f766e;
+}
+
+.air-itinerary-slug {
+    margin-top: 2px;
+    color: #64748b;
+    font-size: 0.82rem;
+}
+
+.air-rating-cell {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #b45309;
+    font-weight: 700;
+}
+
+.air-view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #0f766e;
+    text-decoration: none;
+    font-weight: 600;
+}

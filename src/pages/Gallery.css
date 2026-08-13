@@ -1,0 +1,763 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+
+:root {
+    --scrapbook-bg: #e8e4db;
+    /* Aged paper/cardboard tone */
+    --accent-gold: #b8914b;
+    --tape-color: rgba(243, 229, 171, 0.7);
+    /* More opaque, warmer yellow tape */
+    --text-hand: 'Caveat', cursive;
+    --text-type: 'Courier Prime', monospace;
+    --mag-border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.gallery-page {
+    background-color: var(--scrapbook-bg);
+    min-height: 100vh;
+    color: #333;
+    overflow-x: hidden;
+    background-image:
+        url("https://www.transparenttextures.com/patterns/natural-paper.png"),
+        radial-gradient(circle at 50% 50%, transparent 0%, rgba(0, 0, 0, 0.05) 100%);
+    padding-bottom: 0;
+}
+
+/* --- Hero: Scrapbook Cover --- */
+.gallery-hero-v2 {
+    position: relative;
+    height: 85vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1a1a1a;
+    overflow: hidden;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(1) contrast(0.8);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 40px;
+    /* border: 2px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.3); */
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+.hero-label {
+    font-family: var(--text-type);
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    color: var(--accent-gold);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.hero-title {
+    font-family: var(--text-type);
+    font-size: clamp(2rem, 7vw, 4.5rem);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-family: var(--text-hand);
+    font-size: 1.4rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.hero-torn-divider {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    /* Better height for the asset aspect ratio */
+    z-index: 10;
+    background-color: var(--scrapbook-bg);
+    background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+    -webkit-mask-image: url('../assets/tornpapersection_divider - Copy.png');
+    mask-image: url('../assets/tornpapersection_divider - Copy.png');
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+}
+
+/* Remove the img tag inside if we are using mask-image on the container */
+.hero-torn-divider img {
+    display: none;
+}
+
+.gallery-wrapper,
+.gallery-content {
+    font-family: var(--text-type);
+}
+
+/* --- Content Layout --- */
+/* --- Content Layout --- */
+.gallery-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 40px 200px;
+}
+
+.mag-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #000;
+    border-bottom: 1px solid #000;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #000;
+}
+
+.mag-editorial-prelude {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding-bottom: 40px;
+    /* Reduced from 80px */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.prelude-content {
+    flex: 1;
+    max-width: 800px;
+}
+
+.prelude-title {
+    font-family: var(--text-type);
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.prelude-text {
+    font-family: var(--text-hand);
+    font-size: 1.8rem;
+    line-height: 1.2;
+    color: #444;
+}
+
+.prelude-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    opacity: 0.8;
+}
+
+.mag-barcode {
+    width: 150px;
+    height: 45px;
+    background: repeating-linear-gradient(90deg,
+            #000,
+            #000 1px,
+            transparent 1px,
+            transparent 3px,
+            #000 3px,
+            #000 4px,
+            transparent 4px,
+            transparent 5px,
+            #000 5px,
+            #000 8px,
+            transparent 8px,
+            transparent 10px,
+            #000 10px,
+            #000 11px);
+    background-size: 35px 100%;
+}
+
+.mag-serial {
+    font-size: 0.65rem;
+    font-family: var(--text-type);
+    letter-spacing: 1px;
+    color: #888;
+}
+
+.mag-stamp-archived {
+    font-family: var(--text-type);
+    font-size: 0.7rem;
+    border: 1px solid #c44;
+    color: #c44;
+    padding: 4px 10px;
+    transform: rotate(-10deg);
+    font-weight: 700;
+    margin-top: 20px;
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .mag-section-header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+        font-size: 0.6rem;
+        padding: 15px 0;
+    }
+
+    .mag-editorial-prelude {
+        flex-direction: column;
+        gap: 30px;
+        padding-bottom: 25px;
+        /* Reduced from 40px */
+        margin-bottom: 15px;
+    }
+
+    .prelude-text {
+        font-size: 1.4rem;
+    }
+
+    .prelude-sidebar {
+        align-items: center;
+        opacity: 1;
+    }
+
+    .mag-stamp-archived {
+        margin-top: 10px;
+        transform: rotate(-5deg);
+    }
+}
+
+/* Scrapbook Chapter Titles */
+.mag-chapter-masthead {
+    grid-column: 1 / -1 !important;
+    text-align: left !important;
+    padding: 40px 0 30px !important;
+    /* Reduced from 100px top */
+    border-bottom: 2px dashed rgba(0, 0, 0, 0.1);
+}
+
+.mag-chapter-masthead h2 {
+    font-family: var(--text-type) !important;
+    font-size: 1.8rem !important;
+    background: #1a1a1a;
+    color: #fff;
+    display: inline-block;
+    padding: 5px 20px;
+    transform: rotate(-1.5deg);
+    box-shadow: 4px 4px 0 var(--accent-gold);
+}
+
+/* --- The Scrapbook Grid --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 80px 40px;
+    padding-top: 10px;
+    /* Reduced from 50px */
+}
+
+.grid-item {
+    position: relative;
+    cursor: pointer;
+    background: #fff;
+    padding: 12px 12px 55px 12px;
+    /* Polaroid Style (Bottom margin for text) */
+    box-shadow: 2px 8px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    width: 260px;
+    margin: 0 auto;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Natural-looking rotations */
+.grid-item:nth-child(even) {
+    transform: rotate(2.5deg) translateY(10px);
+}
+
+.grid-item:nth-child(3n) {
+    transform: rotate(-3deg) translateY(-15px);
+}
+
+.grid-item:nth-child(4n) {
+    transform: rotate(1.8deg) translateX(10px);
+}
+
+.grid-item:hover {
+    transform: scale(1.08) rotate(0deg) !important;
+    z-index: 10;
+    box-shadow: 15px 30px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* Masking Tape effect */
+.grid-item::before {
+    content: '';
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    width: 100px;
+    height: 32px;
+    background: var(--tape-color);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    z-index: 5;
+    mix-blend-mode: multiply;
+}
+
+.item-archive-no {
+    position: absolute;
+    bottom: -35px;
+    left: 10px;
+    font-family: var(--text-type);
+    font-size: 0.7rem;
+    opacity: 0.4;
+    color: #000;
+}
+
+/* Image Container */
+.image-clip {
+    width: 100%;
+    aspect-ratio: 1/1;
+    /* Square photos fit the scrapbook best */
+    overflow: hidden;
+    background: #f2f2f2;
+    position: relative;
+    z-index: 1;
+}
+
+.image-clip img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Handwriting Captions */
+.item-minimal-info {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #333;
+    padding: 0 10px;
+}
+
+.item-cat {
+    display: block;
+    font-size: 0.65rem;
+    opacity: 0.5;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+/* Simplified for scrapbook */
+
+.item-title {
+    font-family: var(--text-hand);
+    font-size: 1.6rem;
+    color: #444;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.frame-overlay {
+    position: absolute;
+    inset: 12px 12px 55px 12px;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    z-index: 10;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.grid-item:hover .frame-overlay {
+    opacity: 1;
+}
+
+/* Pull Quote as Sticky Note */
+.mag-pull-quote {
+    grid-column: span 1 !important;
+    background: #feff9c;
+    /* Classic post-it yellow */
+    padding: 30px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    transform: rotate(3deg) !important;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.mag-pull-quote::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 15px;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.quote-text {
+    font-family: var(--text-hand) !important;
+    font-size: 1.6rem !important;
+    color: #222 !important;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* --- Filler Decorations --- */
+.filler-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    pointer-events: none;
+    min-height: 200px;
+}
+
+.scrap-paper {
+    width: 80%;
+    height: 60%;
+    background: #fdfdfd;
+    transform: rotate(-5deg);
+    padding: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.scrap-paper::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    width: 40px;
+    height: 15px;
+    background: var(--tape-color);
+    transform: rotate(45deg);
+}
+
+.sketch-element {
+    font-family: var(--text-hand);
+    color: rgba(0, 0, 0, 0.15);
+    font-size: 5rem;
+    transform: rotate(10deg);
+}
+
+.taped-fragment {
+    width: 120px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transform: rotate(8deg);
+    position: relative;
+}
+
+.taped-fragment::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 20px;
+    width: 60px;
+    height: 16px;
+    background: var(--tape-color);
+}
+
+/* Additional Background "Noise" for the Grid Container */
+.gallery-grid::after {
+    content: '';
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: 300px;
+    height: 300px;
+    background: url("https://www.transparenttextures.com/patterns/handmade-paper.png");
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+/* --- Lightbox (Scrapbook View) --- */
+.gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    background: var(--scrapbook-bg);
+    /* Match the paper vibe */
+    background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+    z-index: 9999;
+    display: flex;
+    padding: 60px;
+    align-items: center;
+}
+
+.lb-content {
+    flex: 1;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.lb-content img {
+    width: 60%;
+    height: 80vh;
+    object-fit: contain;
+    background: #f9f9f9;
+    padding: 20px;
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.lb-footer {
+    width: 30%;
+    text-align: left;
+}
+
+.lb-footer h3 {
+    font-family: var(--text-type);
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.lb-footer p {
+    font-family: var(--text-hand);
+    font-size: 1.8rem;
+    line-height: 1.4;
+    color: #444;
+    border-top: 1px dashed rgba(0, 0, 0, 0.2);
+    padding-top: 20px;
+}
+
+.lb-close {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    color: #000;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.lb-nav {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.lb-nav button {
+    background: #000;
+    color: #fff;
+    border: none;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lb-nav button:hover {
+    background: var(--accent-gold);
+}
+
+/* --- Responsive Optimizations --- */
+@media (max-width: 1024px) {
+    .gallery-hero-v2 {
+        height: 70vh;
+    }
+
+    .hero-title {
+        font-size: clamp(2rem, 10vw, 3.5rem);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+    }
+
+    .lb-content {
+        flex-direction: column;
+        padding: 40px 20px;
+        max-height: 90vh;
+        overflow-y: auto;
+        gap: 20px;
+    }
+
+    .lb-content img {
+        width: 100%;
+        max-height: 50vh;
+        object-fit: contain;
+    }
+
+    .lb-footer {
+        width: 100%;
+        padding-bottom: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-hero-v2 {
+        height: 65vh;
+        border-bottom: none !important;
+        background: #1a1a1a !important;
+        /* Keep dark background for contrast */
+        overflow: hidden !important;
+        /* Clip parallax leaks */
+        position: relative;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+        max-width: 90%;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .gallery-content {
+        padding: 40px 15px 100px;
+        position: relative;
+        z-index: 5;
+        margin-top: -10px;
+        /* Force overlap to hide gaps */
+    }
+
+    .mag-chapter-masthead {
+        padding: 30px 0 20px !important;
+        /* Reduced from 60px top */
+        border-bottom: none !important;
+    }
+
+    .hero-torn-divider {
+        bottom: -1px !important;
+        height: 60px !important;
+        /* Slightly smaller on mobile to avoid distortion */
+        z-index: 15 !important;
+        background-color: var(--scrapbook-bg);
+        pointer-events: none;
+    }
+
+    .mag-chapter-masthead h2 {
+        font-size: 1.4rem !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 10px;
+    }
+
+    .grid-item {
+        width: 100%;
+        max-width: none;
+        padding: 8px 8px 35px 8px;
+        transform: rotate(0.5deg) !important;
+        /* Subtle uniform rotation to avoid overlap */
+    }
+
+    .lb-close {
+        top: 0px;
+        right: 20px;
+        background: #fff;
+        color: #000;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 10001;
+    }
+
+    .lb-nav {
+        width: 100%;
+        bottom: 0;
+        right: 0;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.95);
+        padding: 15px 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    .lb-nav button {
+        width: 60px;
+        height: 50px;
+        margin: 0 10px;
+    }
+
+    /* Hide redundant elements on mobile */
+    .filler-item:nth-of-type(3n) {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-hero-v2 {
+        height: 55vh;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .item-title {
+        font-size: 1rem;
+    }
+
+    .item-cat {
+        font-size: 0.55rem;
+    }
+
+    .grid-item::before {
+        width: 60px;
+        height: 20px;
+        top: -10px;
+    }
+
+    .mag-pull-quote {
+        padding: 15px;
+        font-size: 0.9rem;
+        height: auto;
+        min-height: 200px;
+    }
+
+    /* Stack meta info on very small screens */
+    .lb-meta>div:first-child {
+        flex-direction: column !important;
+        gap: 10px;
+    }
+}

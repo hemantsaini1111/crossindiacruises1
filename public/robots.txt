@@ -1,0 +1,45 @@
+# robots.txt for CrossIndia Cruises
+# https://crossindiacruises.com
+# India's First Verified Cruise Booking Platform
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private routes
+Disallow: /admin/
+Disallow: /login
+Disallow: /signup
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /email-confirmation
+Disallow: /profile
+Disallow: /my-bookings
+Disallow: /pnr-lookup
+Disallow: /booking/confirmation/
+
+# Allow important public pages
+Allow: /
+Allow: /about
+Allow: /contact
+Allow: /blog
+Allow: /blog/*
+Allow: /events
+Allow: /event/*
+Allow: /destinations
+Allow: /destination/*
+Allow: /all-river-routes
+Allow: /route/*
+Allow: /browse
+Allow: /itinerary/*
+Allow: /discover
+Allow: /explore-destinations
+Allow: /gallery
+Allow: /collaborate
+Allow: /terms-and-conditions
+Allow: /privacy-policy
+
+# Allow booking pages (public)
+Allow: /booking/*
+
+# Sitemap location
+Sitemap: https://crossindiacruises.com/sitemap.xml

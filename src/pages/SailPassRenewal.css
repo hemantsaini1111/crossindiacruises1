@@ -1,0 +1,266 @@
+.sailpass-renewal {
+    min-height: 100vh;
+    background: #f9fafb;
+    padding: 40px 20px 80px;
+}
+
+.sailpass-renewal-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sailpass-renewal-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+}
+
+.sailpass-renewal-spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid #e5e7eb;
+    border-top-color: #d4af37;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.sailpass-renewal-empty {
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+}
+
+.sailpass-renewal-empty h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 12px 0;
+}
+
+.sailpass-renewal-empty p {
+    font-size: 16px;
+    color: #6b7280;
+    margin: 0 0 32px 0;
+}
+
+.sailpass-renewal-join-button {
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sailpass-renewal-join-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.sailpass-renewal-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.sailpass-renewal-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.sailpass-renewal-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0;
+}
+
+.sailpass-renewal-section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 24px 0;
+}
+
+.sailpass-renewal-review {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.sailpass-renewal-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.sailpass-renewal-stat {
+    text-align: center;
+    padding: 24px;
+    background: #f9fafb;
+    border-radius: 12px;
+}
+
+.sailpass-renewal-stat-icon {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.sailpass-renewal-stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+
+.sailpass-renewal-stat-label {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.sailpass-renewal-options {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.sailpass-renewal-options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.sailpass-renewal-option {
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+}
+
+.sailpass-renewal-option:hover {
+    border-color: #d4af37;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.1);
+}
+
+.sailpass-renewal-option-header {
+    margin-bottom: 24px;
+}
+
+.sailpass-renewal-option-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 16px 0;
+}
+
+.sailpass-renewal-option-price {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.sailpass-renewal-original-price {
+    font-size: 24px;
+    color: #6b7280;
+    text-decoration: line-through;
+}
+
+.sailpass-renewal-discounted-price {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.sailpass-renewal-discount-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #d1fae5;
+    color: #059669;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.sailpass-renewal-upgrade-benefits {
+    margin-top: 12px;
+}
+
+.sailpass-renewal-upgrade-benefits p {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.sailpass-renewal-option-button {
+    width: 100%;
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.sailpass-renewal-option-button:hover {
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a2e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.sailpass-renewal-footer {
+    text-align: center;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.sailpass-renewal-footer p {
+    font-size: 16px;
+    color: #1a1a2e;
+    margin: 8px 0;
+}
+
+.sailpass-renewal-footer-note {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+@media (max-width: 768px) {
+    .sailpass-renewal-title {
+        font-size: 32px;
+    }
+
+    .sailpass-renewal-options-grid {
+        grid-template-columns: 1fr;
+    }
+}

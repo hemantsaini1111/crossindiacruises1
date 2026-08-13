@@ -1,0 +1,28 @@
+.gallery {
+  padding: 5rem 2rem;
+  background-color: #E5E7EB;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-title {
+  font-family: 'Quintessential', cursive;
+  font-size: 3rem;
+  color: #111327;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 400;
+}
+
+.gallery-title span {
+  color: #1FA44C;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}

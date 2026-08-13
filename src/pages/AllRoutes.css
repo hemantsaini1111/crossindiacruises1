@@ -1,0 +1,714 @@
+/* --- GLOBAL PAGE STYLES --- */
+.all-routes-page {
+    background-color: #FAFAFA;
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    color: #2c3e50;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* --- HERO SECTION --- */
+.all-routes-hero {
+    position: relative;
+    height: 70vh;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: #fff;
+    margin-bottom: 0;
+}
+
+.hero-bg-wrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: slowZoom 20s infinite alternate;
+}
+
+@keyframes slowZoom {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 70%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 8px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    border-radius: 50px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.all-routes-hero h1 {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: #fff;
+    margin-bottom: 30px;
+    line-height: 1.1;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.all-routes-hero p {
+    font-family: 'Outfit', sans-serif;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.2rem;
+    line-height: 1.8;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    max-width: 700px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* --- INTRO SECTION --- */
+.routes-intro-section {
+    padding: 80px 20px 40px;
+    text-align: center;
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.intro-quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.intro-divider {
+    width: 60px;
+    height: 4px;
+    background: #c5a059;
+    /* Gold accent */
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* --- GRID LAYOUT --- */
+.all-routes-grid-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 60px 40px 120px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    /* Decrease min width for smaller cards */
+    gap: 30px;
+    /* Reduced gap */
+    position: relative;
+    z-index: 2;
+}
+
+.all-routes-grid-container > a,
+.route-card-link-wrapper {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- PREMIUM CARD STYLES --- */
+.premium-route-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    height: 100%;
+}
+
+.premium-route-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Area */
+.premium-card-image-wrap {
+    position: relative;
+    height: 220px;
+    /* Reduced height */
+    overflow: hidden;
+}
+
+.premium-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.premium-route-card:hover .premium-card-image {
+    transform: scale(1.08);
+}
+
+.premium-duration-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #3C6E71;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Content Area */
+.premium-card-content {
+    padding: 25px;
+    /* Reduced padding */
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.premium-card-header {
+    margin-bottom: 20px;
+}
+
+.premium-card-title {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.6rem;
+    /* Smaller title */
+    color: #1a2c3a;
+    margin: 0;
+    line-height: 1.2;
+    transition: color 0.3s;
+}
+
+.premium-route-card:hover .premium-card-title {
+    color: #3c6e71;
+}
+
+/* Journey Visual (Landing Page Style) */
+.premium-journey-visual {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: #f4f6f8;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.journey-text {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text-teal-600 {
+    color: #3C6E71;
+    flex-shrink: 0;
+}
+
+
+/* Highlights */
+.premium-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.highlight-pill {
+    background: #f4f6f8;
+    color: #64748b;
+    padding: 4px 10px;
+    /* Reduced padding */
+    border-radius: 50px;
+    font-size: 0.75rem;
+    /* Smaller font */
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.premium-route-card:hover .highlight-pill {
+    background: rgba(60, 110, 113, 0.1);
+    color: #3c6e71;
+}
+
+/* Footer & Button */
+.premium-card-footer {
+    border-top: 1px solid #f0f0f0;
+    padding-top: 20px;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-block span:first-child {
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #999;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.price-block-value {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #2c3e50;
+    font-family: 'Outfit', sans-serif;
+    display: block;
+}
+
+.explore-btn-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2c3e50;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    border: none;
+}
+
+.explore-btn-icon:hover {
+    background: #3C6E71;
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(60, 110, 113, 0.2);
+}
+
+/* --- SKETCHES --- */
+.ar-sketch-ship {
+    position: absolute;
+    top: 600px;
+    left: -100px;
+    width: 400px;
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 1;
+    filter: sepia(0.3);
+}
+
+.ar-sketch-anchor {
+    position: absolute;
+    bottom: 200px;
+    right: -50px;
+    width: 250px;
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 1;
+    transform: rotate(20deg);
+    filter: sepia(0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .all-routes-grid-container {
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .ar-sketch-ship,
+    .ar-sketch-anchor {
+        opacity: 0.2;
+        width: 200px;
+    }
+}
+
+/* --- MOBILE RESPONSIVE STYLES --- */
+@media (max-width: 768px) {
+    .all-routes-hero {
+        height: 50vh;
+        min-height: 400px;
+    }
+
+    .hero-content {
+        padding: 0 16px;
+    }
+
+    .hero-badge {
+        padding: 6px 14px;
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    .all-routes-hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .all-routes-hero p {
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+    .routes-intro-section {
+        padding: 50px 16px 30px;
+    }
+
+    .intro-quote {
+        font-size: 1.3rem;
+        line-height: 1.4;
+    }
+
+    .all-routes-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 40px 12px 80px;
+        gap: 10px;
+    }
+
+    .premium-route-card {
+        border-radius: 10px;
+    }
+
+    .premium-card-image-wrap {
+        height: 140px;
+    }
+
+    .premium-duration-badge {
+        top: 8px;
+        right: 8px;
+        padding: 3px 6px;
+        font-size: 0.6rem;
+    }
+
+    .premium-card-content {
+        padding: 10px;
+    }
+
+    .premium-card-header {
+        margin-bottom: 8px;
+    }
+
+    .premium-card-title {
+        font-size: 0.95rem;
+        line-height: 1.3;
+    }
+
+    .premium-journey-visual {
+        flex-direction: column;
+        gap: 4px;
+        padding: 6px 8px;
+        font-size: 0.7rem;
+        margin-bottom: 8px;
+    }
+
+    .journey-text {
+        white-space: normal;
+        text-align: center;
+        font-size: 0.65rem;
+    }
+
+    .text-teal-600 {
+        width: 12px;
+        height: 12px;
+    }
+
+    .premium-highlights {
+        gap: 4px;
+        margin-bottom: 8px;
+    }
+
+    .highlight-pill {
+        padding: 2px 6px;
+        font-size: 0.6rem;
+    }
+
+    .premium-card-footer {
+        padding-top: 8px;
+        flex-direction: column;
+        gap: 8px;
+        align-items: stretch;
+    }
+
+    .price-block {
+        text-align: center;
+    }
+
+    .price-block span:first-child {
+        font-size: 0.55rem;
+    }
+
+    .price-block-value {
+        font-size: 0.85rem;
+    }
+
+    .explore-btn-icon {
+        width: 100%;
+        height: 32px;
+        border-radius: 6px;
+    }
+
+    .ar-sketch-ship,
+    .ar-sketch-anchor {
+        display: none;
+    }
+}
+
+/* --- SMALL MOBILE DEVICES (iPhone SE, etc.) --- */
+@media (max-width: 480px) {
+    .all-routes-hero {
+        height: 45vh;
+        min-height: 350px;
+    }
+
+    .hero-badge {
+        padding: 5px 12px;
+        font-size: 0.6rem;
+        letter-spacing: 1.5px;
+        margin-bottom: 16px;
+    }
+
+    .all-routes-hero h1 {
+        font-size: 2rem;
+        margin-bottom: 16px;
+    }
+
+    .all-routes-hero p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .routes-intro-section {
+        padding: 40px 12px 25px;
+    }
+
+    .intro-quote {
+        font-size: 1.1rem;
+        line-height: 1.3;
+    }
+
+    .all-routes-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 10px 60px;
+        gap: 8px;
+    }
+
+    .premium-card-image-wrap {
+        height: 120px;
+    }
+
+    .premium-duration-badge {
+        top: 6px;
+        right: 6px;
+        padding: 2px 5px;
+        font-size: 0.55rem;
+    }
+
+    .premium-card-content {
+        padding: 8px;
+    }
+
+    .premium-card-header {
+        margin-bottom: 6px;
+    }
+
+    .premium-card-title {
+        font-size: 0.85rem;
+        line-height: 1.25;
+    }
+
+    .premium-journey-visual {
+        padding: 5px 6px;
+        font-size: 0.65rem;
+        margin-bottom: 6px;
+        gap: 3px;
+    }
+
+    .journey-text {
+        font-size: 0.6rem;
+    }
+
+    .text-teal-600 {
+        width: 10px;
+        height: 10px;
+    }
+
+    .premium-highlights {
+        margin-bottom: 6px;
+        gap: 3px;
+    }
+
+    .highlight-pill {
+        padding: 2px 5px;
+        font-size: 0.55rem;
+    }
+
+    .premium-card-footer {
+        padding-top: 6px;
+        gap: 6px;
+    }
+
+    .price-block span:first-child {
+        font-size: 0.5rem;
+    }
+
+    .price-block-value {
+        font-size: 0.75rem;
+    }
+
+    .explore-btn-icon {
+        height: 30px;
+    }
+}
+
+/* --- EXTRA SMALL MOBILE DEVICES --- */
+@media (max-width: 375px) {
+    .all-routes-hero {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .hero-content {
+        padding: 0 12px;
+    }
+
+    .hero-badge {
+        padding: 4px 10px;
+        font-size: 0.55rem;
+        margin-bottom: 12px;
+    }
+
+    .all-routes-hero h1 {
+        font-size: 1.75rem;
+        margin-bottom: 12px;
+    }
+
+    .all-routes-hero p {
+        font-size: 0.85rem;
+    }
+
+    .routes-intro-section {
+        padding: 35px 10px 20px;
+    }
+
+    .intro-quote {
+        font-size: 1rem;
+    }
+
+    .all-routes-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px 8px 50px;
+        gap: 6px;
+    }
+
+    .premium-card-image-wrap {
+        height: 110px;
+    }
+
+    .premium-duration-badge {
+        top: 5px;
+        right: 5px;
+        padding: 2px 4px;
+        font-size: 0.5rem;
+    }
+
+    .premium-card-content {
+        padding: 6px;
+    }
+
+    .premium-card-header {
+        margin-bottom: 4px;
+    }
+
+    .premium-card-title {
+        font-size: 0.75rem;
+        line-height: 1.2;
+    }
+
+    .premium-journey-visual {
+        padding: 4px 5px;
+        font-size: 0.6rem;
+        margin-bottom: 4px;
+        gap: 2px;
+    }
+
+    .journey-text {
+        font-size: 0.55rem;
+    }
+
+    .text-teal-600 {
+        width: 9px;
+        height: 9px;
+    }
+
+    .premium-highlights {
+        margin-bottom: 4px;
+        gap: 2px;
+    }
+
+    .highlight-pill {
+        font-size: 0.5rem;
+        padding: 1px 4px;
+    }
+
+    .premium-card-footer {
+        padding-top: 4px;
+        gap: 4px;
+    }
+
+    .price-block span:first-child {
+        font-size: 0.45rem;
+    }
+
+    .price-block-value {
+        font-size: 0.7rem;
+    }
+
+    .explore-btn-icon {
+        height: 28px;
+    }
+}

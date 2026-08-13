@@ -1,0 +1,59 @@
+{
+  "name": "crossindiacruise",
+  "private": true,
+  "version": "0.0.0",
+  "author": "Indrajit <https://github.com/indrajit002>",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit --project tsconfig.app.json && tsc --noEmit --project tsconfig.node.json && vite build && node scripts/generate-sitemap.js && node scripts/prerender-blog.js",
+    "sitemap": "node scripts/generate-sitemap.js",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
+    "@types/dompurify": "^3.0.5",
+    "@types/react-google-recaptcha": "^2.1.9",
+    "clsx": "^2.1.1",
+    "dompurify": "^3.3.1",
+    "framer-motion": "^12.24.12",
+    "fuse.js": "^7.1.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.0.0",
+    "lodash-es": "^4.18.1",
+    "lucide-react": "^0.562.0",
+    "razorpay": "^2.9.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-google-recaptcha": "^3.1.0",
+    "react-helmet-async": "^2.0.5",
+    "react-quill-new": "^3.7.0",
+    "react-razorpay": "^3.0.1",
+    "react-router-dom": "^7.11.0",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^24.10.1",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.23",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "postcss": "^8.5.6",
+    "supabase": "^2.85.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.4"
+  }
+}

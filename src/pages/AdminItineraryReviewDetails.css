@@ -1,0 +1,138 @@
+.admin-itinerary-review-details-page {
+    padding: 10px 4px;
+}
+
+.aird-header h1 {
+    margin: 10px 0 4px;
+    font-size: 1.7rem;
+    color: #0f172a;
+}
+
+.aird-header p {
+    color: #64748b;
+}
+
+.aird-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #0f766e;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.aird-loading,
+.aird-empty {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    color: #64748b;
+}
+
+.aird-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.aird-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.aird-top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.aird-top-row h3 {
+    margin: 0;
+    color: #0f172a;
+}
+
+.aird-top-row p {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 0.86rem;
+}
+
+.aird-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.aird-status.approved {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.aird-status.pending {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.aird-ratings {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    color: #334155;
+    font-size: 0.9rem;
+}
+
+.aird-ratings > div {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.aird-review-text {
+    margin-top: 12px;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.aird-images {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+.aird-images img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.aird-actions {
+    margin-top: 12px;
+}
+
+.aird-toggle-btn {
+    border: 0;
+    border-radius: 8px;
+    background: #0f766e;
+    color: #fff;
+    padding: 10px 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.aird-toggle-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

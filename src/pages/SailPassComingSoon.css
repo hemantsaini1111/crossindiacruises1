@@ -1,0 +1,484 @@
+/* =============================================
+   SailPass Coming Soon Page — Premium Styles
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ---- Page Shell ---- */
+.sailpass-cs-page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ---- Main ---- */
+.sailpass-cs-main {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 24px 200px;
+}
+
+/* ============================
+   ANIMATED BACKGROUND
+   ============================ */
+.sailpass-cs-bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-gradient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+  animation: orbFloat 10s ease-in-out infinite alternate;
+}
+
+.orb-1 {
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(197, 160, 89, 0.08), transparent 70%);
+  top: -200px;
+  left: -200px;
+  animation-delay: 0s;
+}
+
+.orb-2 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.08), transparent 70%);
+  bottom: -150px;
+  right: -100px;
+  animation-delay: 3s;
+}
+
+.orb-3 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(197, 160, 89, 0.06), transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation-delay: 6s;
+}
+
+@keyframes orbFloat {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, 40px) scale(1.05); }
+}
+
+.cs-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(197, 160, 89, 0.25);
+  border-radius: 50%;
+  bottom: -10px;
+  animation: particleRise linear infinite;
+}
+
+@keyframes particleRise {
+  0% { transform: translateY(0) scale(1); opacity: 0.6; }
+  100% { transform: translateY(-100vh) scale(0); opacity: 0; }
+}
+
+/* ---- Waves ---- */
+.cs-waves-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+}
+
+.cs-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wave-1 { fill: rgba(197, 160, 89, 0.04); animation: waveShift 8s linear infinite; }
+.wave-2 { fill: rgba(14, 165, 233, 0.03); animation: waveShift 12s linear infinite reverse; }
+
+@keyframes waveShift {
+  0%, 100% { d: path("M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z"); }
+  50% { d: path("M0,40 C360,100 1080,20 1440,80 L1440,120 L0,120 Z"); }
+}
+
+/* ============================
+   CONTENT LAYER
+   ============================ */
+.sailpass-cs-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 860px;
+  width: 100%;
+  text-align: center;
+}
+
+/* ---- Back Link ---- */
+.cs-back-link-wrapper {
+  align-self: flex-start;
+}
+
+.cs-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+}
+
+.cs-back-link:hover {
+  color: #c5a059;
+}
+
+/* ---- Header ---- */
+.cs-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.cs-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(197, 160, 89, 0.1);
+  border: 1px solid rgba(197, 160, 89, 0.35);
+  color: #b38b3f;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  padding: 6px 16px;
+  border-radius: 50px;
+}
+
+.cs-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cs-title-sail {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cs-title-pass {
+  background: linear-gradient(135deg, #c5a059 0%, #f0d48a 50%, #c5a059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cs-subtitle {
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+  color: #334155;
+  line-height: 1.7;
+  font-weight: 300;
+  max-width: 560px;
+}
+
+.cs-subtitle-highlight {
+  color: #b38b3f;
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* ============================
+   3D CARD
+   ============================ */
+.cs-card-scene {
+  perspective: 1200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.cs-card-wrapper {
+  position: relative;
+  width: min(520px, 90vw);
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.15),
+    0 0 50px rgba(197, 160, 89, 0.08),
+    inset 0 0 40px rgba(255, 255, 255, 0.03);
+}
+
+.cs-card-img {
+  width: 100%;
+  border-radius: 20px;
+  display: block;
+  user-select: none;
+  position: relative;
+  z-index: 1;
+}
+
+.cs-card-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  z-index: 2;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.cs-card-reflection {
+  position: absolute;
+  bottom: -40px;
+  left: 5%;
+  right: 5%;
+  height: 40px;
+  background: linear-gradient(to bottom, rgba(197, 160, 89, 0.1), transparent);
+  filter: blur(8px);
+  border-radius: 50%;
+  transform: scaleY(-0.3) translateY(20px);
+  pointer-events: none;
+}
+
+/* ============================
+   COMING SOON LABEL
+   ============================ */
+.cs-coming-soon-label {
+  margin-top: -8px;
+}
+
+.cs-label-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+
+.cs-label-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #c5a059;
+  animation: dotPulse 2s ease-in-out infinite;
+}
+
+.cs-label-dot:last-child {
+  animation-delay: 1s;
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.6); }
+}
+
+/* ============================
+   DESCRIPTION
+   ============================ */
+.cs-description {
+  max-width: 560px;
+}
+
+.cs-description p {
+  color: #475569;
+  font-size: 0.98rem;
+  line-height: 1.8;
+  font-weight: 300;
+  margin: 0;
+}
+
+/* ============================
+   NOTIFY SECTION
+   ============================ */
+.cs-notify-section {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.cs-notify-label {
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.cs-email-form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.cs-email-input {
+  flex: 1;
+  background: #f8fafc;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+  border-radius: 50px;
+  padding: 14px 22px;
+  color: #0f172a;
+  font-size: 0.92rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
+}
+
+.cs-email-input::placeholder {
+  color: #94a3b8;
+}
+
+.cs-email-input:focus {
+  border-color: #c5a059;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.15);
+}
+
+.cs-notify-btn {
+  background: linear-gradient(135deg, #c5a059, #f0d48a, #c5a059);
+  background-size: 200%;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 28px;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-position 0.4s, box-shadow 0.3s;
+  white-space: nowrap;
+  box-shadow: 0 4px 20px rgba(197, 160, 89, 0.25);
+}
+
+.cs-notify-btn:hover {
+  background-position: right center;
+  box-shadow: 0 8px 30px rgba(197, 160, 89, 0.45);
+}
+
+@media (max-width: 480px) {
+  .cs-email-form {
+    flex-direction: column;
+  }
+  .cs-notify-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Success State */
+.cs-success-msg {
+  background: #fdfaf2;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  border-radius: 20px;
+  padding: 28px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-success-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.cs-success-msg h3 {
+  color: #b38b3f;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.cs-success-msg p {
+  color: #475569;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ============================
+   PERKS PREVIEW
+   ============================ */
+.cs-perks-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 20px;
+}
+
+.cs-perks-title {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #64748b;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.cs-perks-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cs-perk-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  border-radius: 50px;
+  padding: 10px 18px;
+  font-size: 0.82rem;
+  color: #334155;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: background 0.3s, border-color 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+.cs-perk-chip:hover {
+  background: rgba(197, 160, 89, 0.05);
+  border-color: rgba(197, 160, 89, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(197, 160, 89, 0.15);
+}
+
+.cs-perk-icon {
+  font-size: 1.1rem;
+}
+

@@ -1,0 +1,1540 @@
+/* VOYAGE CHECKOUT - PROFESSIONAL ARCHITECTURE */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    --fk-bg: #f5f7f9;
+    --fk-teal: #3c7a71;
+    --fk-white: #ffffff;
+    --fk-text: #1a1a1a;
+    --fk-text-light: #666666;
+    --fk-border: #d1d5db;
+    --fk-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --fk-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.guest-login-banner {
+    background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.guest-login-banner .banner-icon {
+    background: rgba(255, 255, 255, 0.2);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.guest-login-banner .banner-text {
+    flex: 1;
+}
+
+.guest-login-banner .banner-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.guest-login-banner .banner-text p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.banner-login-btn {
+    background: white;
+    color: #0f766e;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.banner-login-btn:hover {
+    background: #f8fafc;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 640px) {
+    .guest-login-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .banner-login-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.booking-page-root {
+    background-color: var(--fk-bg);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: var(--fk-text);
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.checkout-navbar {
+    height: 64px;
+    background: var(--fk-teal);
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* MAIN LAYOUT */
+.checkout-layout {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    gap: 32px;
+    padding: 32px 40px;
+}
+
+/* LEFT: SCROLLABLE COLUMN */
+.checkout-main-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: auto;
+}
+
+.checkout-main-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.checkout-main-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.checkout-main-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* RIGHT: FIXED SIDEBAR */
+.checkout-sidebar-fixed {
+    position: sticky;
+    top: 32px;
+    height: max-content;
+}
+
+/* CARDS */
+.step-card {
+    background: var(--fk-white);
+    border-radius: 8px;
+    border: 1px solid var(--fk-border);
+    box-shadow: var(--fk-shadow-sm);
+    transition: transform 0.2s;
+}
+
+.step-card.active {
+    box-shadow: var(--fk-shadow-md);
+}
+
+.step-header {
+    background: #f8fafc;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--fk-border);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-radius: 8px 8px 0 0;
+}
+
+.step-number {
+    background: var(--fk-teal);
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.step-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--fk-teal);
+}
+
+.step-content {
+    padding: 32px 24px;
+}
+
+/* FORM FIELDS */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field-group.full {
+    grid-column: span 2;
+}
+
+.field-group label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--fk-text-light);
+}
+
+.modern-input {
+    border: 1.5px solid #e2e8f0;
+    padding: 12px 16px;
+    font-size: 16px;
+    border-radius: 6px;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+.modern-input:focus {
+    outline: none;
+    border-color: var(--fk-teal);
+    box-shadow: 0 0 0 3px rgba(60, 122, 113, 0.1);
+}
+
+textarea.modern-input {
+    resize: none;
+}
+
+/* PAYMENT OPTIONS */
+.payment-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payment-item {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.payment-item:hover {
+    border-color: #cbd5e1;
+}
+
+.payment-item.active {
+    border-color: var(--fk-teal);
+    background: #f0f9f9;
+}
+
+.radio-circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #cbd5e1;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 2px;
+    position: relative;
+}
+
+.payment-item.active .radio-circle {
+    border-color: var(--fk-teal);
+}
+
+.payment-item.active .radio-circle::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: var(--fk-teal);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.payment-label h4 {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.payment-label p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--fk-text-light);
+}
+
+/* PACKAGE MINI CARD (SIDEBAR) */
+.package-mini-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--fk-border);
+    margin-bottom: 16px;
+    padding: 12px;
+    display: flex;
+    gap: 16px;
+    box-shadow: var(--fk-shadow-sm);
+}
+
+.mini-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.mini-info h4 {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--fk-text);
+}
+
+.mini-info p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--fk-text-light);
+    line-height: 1.4;
+}
+
+.price-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--fk-border);
+    box-shadow: var(--fk-shadow-sm);
+    margin-bottom: 16px;
+}
+
+.price-card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.price-card-header h3 {
+    margin: 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--fk-text-light);
+    font-weight: 700;
+}
+
+.price-card-body {
+    padding: 24px 20px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.price-row.total {
+    border-top: 1px dashed #cbd5e1;
+    margin-top: 12px;
+    padding-top: 12px;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--fk-text);
+}
+
+/* THE ROYAL GOLD MEMBER CARD */
+.sailpass-gold-card {
+    margin-top: 24px;
+    background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    background-size: 400% 400%;
+    animation: gold-gradient 15s ease infinite;
+    border-radius: 10px;
+    padding: 24px 20px;
+    color: #2d2412;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 20px 40px rgba(184, 134, 11, 0.25);
+}
+
+@keyframes gold-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.gold-card-shine {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.4) 50%,
+            rgba(255, 255, 255, 0) 100%);
+    transform: skewX(-25deg);
+    animation: shine 5s infinite;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+
+    20% {
+        left: 150%;
+    }
+
+    100% {
+        left: 150%;
+    }
+}
+
+.gold-card-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.gold-card-top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.gold-card-left {
+    flex: 1;
+    min-width: 0;
+}
+
+.gold-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.gold-emblem {
+    color: #2d2412;
+    display: flex;
+    align-items: center;
+}
+
+.gold-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.9;
+
+}
+
+.gold-perk-summary {
+    width: fit-content;
+}
+
+.gold-perk-summary h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin: 0 0 6px 0;
+    color: #2d2412;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.gold-perk-summary p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    color: rgba(45, 36, 18, 0.85);
+}
+
+.gold-card-right {
+    flex-shrink: 0;
+}
+
+.gold-savings-block {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.savings-top {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    margin-bottom: -4px;
+}
+
+.savings-amount {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.gold-savings-block .gold-currency {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000 !important;
+}
+
+.gold-savings-block .gold-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: #000 !important;
+}
+
+.gold-off-badge {
+    font-size: 10px;
+    font-weight: 800;
+    background: #2d2412;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 100px;
+    margin-top: 4px;
+}
+
+.gold-card-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 24px;
+}
+
+.gold-primary-btn {
+    width: 100%;
+    max-width: 280px;
+    background: #2d2412;
+    color: #ffffff;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gold-primary-btn:hover {
+    background: #1a150b;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.gold-starting-at {
+    font-size: 11px;
+    color: rgba(0, 0, 0, 0.6);
+    font-weight: 600;
+}
+
+.gold-starting-at span {
+    font-weight: 800;
+    color: #2d2412;
+}
+
+/* Mobile Responsive Styles for SailPass Gold Card - Desktop views remain untouched */
+@media (max-width: 768px) {
+    .sailpass-gold-card {
+        padding: 20px 16px;
+        margin-top: 20px;
+        border-radius: 8px;
+    }
+
+    .gold-card-content {
+        gap: 20px;
+    }
+
+    .gold-card-top-section {
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .gold-card-left {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .gold-card-header {
+        justify-content: flex-start;
+        margin-bottom: 12px;
+    }
+
+    .gold-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .gold-perk-summary {
+        width: fit-content;
+    }
+
+    .gold-perk-summary h3 {
+        font-size: 14px;
+        white-space: nowrap;
+        text-align: left;
+        margin-bottom: 6px;
+        line-height: 1.3;
+    }
+
+    .gold-perk-summary p {
+        font-size: 11px;
+        text-align: left;
+        line-height: 1.4;
+    }
+
+    .gold-card-right {
+        flex-shrink: 0;
+    }
+
+    .gold-savings-block {
+        align-items: flex-end;
+        text-align: right;
+    }
+
+    .savings-top {
+        font-size: 8px;
+        margin-bottom: -2px;
+    }
+
+    .gold-currency {
+        font-size: 18px;
+    }
+
+    .gold-value {
+        font-size: 32px;
+    }
+
+    .gold-off-badge {
+        font-size: 8px;
+        padding: 3px 8px;
+        margin-top: 4px;
+    }
+
+    .gold-card-footer {
+        padding-top: 20px;
+        gap: 10px;
+    }
+
+    .gold-primary-btn {
+        max-width: 100%;
+        padding: 14px;
+        font-size: 13px;
+        letter-spacing: 0.8px;
+    }
+
+    .gold-starting-at {
+        font-size: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .sailpass-gold-card {
+        padding: 18px 14px;
+        margin-top: 16px;
+    }
+
+    .gold-card-content {
+        gap: 18px;
+    }
+
+    .gold-card-top-section {
+        gap: 10px;
+    }
+
+    .gold-card-header {
+        margin-bottom: 10px;
+        gap: 6px;
+    }
+
+    .gold-emblem svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .gold-label {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .gold-perk-summary h3 {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .gold-perk-summary p {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .savings-top {
+        font-size: 7px;
+    }
+
+    .gold-currency {
+        font-size: 16px;
+    }
+
+    .gold-value {
+        font-size: 28px;
+    }
+
+    .gold-off-badge {
+        font-size: 7px;
+        padding: 2px 6px;
+    }
+
+    .gold-card-footer {
+        padding-top: 18px;
+    }
+
+    .gold-primary-btn {
+        padding: 12px;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+
+    .gold-starting-at {
+        font-size: 9px;
+        padding: 0 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .sailpass-gold-card {
+        padding: 16px 12px;
+    }
+
+    .gold-card-content {
+        gap: 16px;
+    }
+
+    .gold-card-top-section {
+        gap: 8px;
+    }
+
+    .gold-card-header {
+        margin-bottom: 8px;
+    }
+
+    .gold-perk-summary h3 {
+        font-size: 12px;
+    }
+
+    .gold-perk-summary p {
+        font-size: 9px;
+    }
+
+    .gold-currency {
+        font-size: 14px;
+    }
+
+    .gold-value {
+        font-size: 24px;
+    }
+
+    .gold-card-footer {
+        padding-top: 16px;
+    }
+
+    .gold-primary-btn {
+        padding: 11px;
+        font-size: 11px;
+    }
+
+    .gold-starting-at {
+        font-size: 8px;
+    }
+}
+
+/* BUTTON */
+.checkout-btn {
+    background: #ff6000;
+    color: white;
+    padding: 18px 40px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+    box-shadow: 0 4px 6px rgba(255, 96, 0, 0.2);
+}
+
+.checkout-btn:hover {
+    background: #e65600;
+}
+
+.checkout-btn:disabled {
+    background: #cbd5e1;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+/* SUCCESS SCREEN */
+.no-layout {
+    overflow-y: auto !important;
+    background: #f8fafc;
+}
+
+.booking-success-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.booking-success-card {
+    background: white;
+    max-width: 500px;
+    width: 100%;
+    padding: 60px 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f5f9;
+}
+
+.success-icon-badge {
+    width: 80px;
+    height: 80px;
+    background: #f0fdf4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 32px;
+}
+
+.booking-success-card h1 {
+    font-size: 32px;
+    color: var(--fk-teal);
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.booking-success-card p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.success-details {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.s-detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.s-detail-row:last-child {
+    margin-bottom: 0;
+}
+
+.s-detail-row span {
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.s-detail-row strong {
+    color: var(--fk-text);
+    font-weight: 600;
+}
+
+.back-home-btn {
+    display: inline-block;
+    padding: 16px 32px;
+    background: var(--fk-teal);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.back-home-btn:hover {
+    background: #2d5c55;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(60, 122, 113, 0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .checkout-layout {
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+    .checkout-main-scroll {
+        overflow: visible;
+        height: auto;
+        padding-right: 0;
+    }
+
+    .checkout-sidebar-fixed {
+        order: -1;
+        margin-bottom: 32px;
+        height: auto;
+    }
+
+    .booking-page-root {
+        overflow-y: auto;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-container {
+        padding: 0 16px;
+    }
+
+    .checkout-navbar h2 {
+        font-size: 15px !important;
+    }
+
+    .checkout-navbar span {
+        display: none;
+    }
+
+    .checkout-layout {
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .step-header {
+        padding: 16px;
+    }
+
+    .step-content {
+        padding: 20px 16px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .field-group.full {
+        grid-column: span 1;
+    }
+
+    .payment-item {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .checkout-btn {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .booking-success-card {
+        padding: 40px 20px;
+    }
+
+    .booking-success-card h1 {
+        font-size: 24px;
+    }
+
+    .mini-img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .package-mini-card {
+        gap: 12px;
+    }
+
+    .price-row {
+        font-size: 14px;
+    }
+
+    .price-row.total {
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .checkout-navbar h2 span {
+        display: none !important;
+    }
+
+    .checkout-navbar>div>div:last-child {
+        display: none !important;
+    }
+
+    .booking-success-card {
+        padding: 40px 16px;
+    }
+
+    .booking-success-card h1 {
+        font-size: 22px;
+    }
+}
+
+/* PASSENGER MANAGEMENT SYSTEM - IRCTC STYLE */
+.passenger-manifest-section {
+    margin-top: 32px;
+}
+
+.passenger-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    position: relative;
+    transition: all 0.2s;
+}
+
+.passenger-card:hover {
+    border-color: var(--fk-teal);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.passenger-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.passenger-card-header h3 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--fk-teal);
+    margin: 0;
+}
+
+.remove-passenger-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.remove-passenger-btn:hover {
+    background: #fecaca;
+    color: #dc2626;
+}
+
+@media (max-width: 768px) {
+    .remove-passenger-btn {
+        padding: 4px 8px;
+        font-size: 11px;
+        gap: 4px;
+        border-radius: 4px;
+    }
+
+    .remove-passenger-btn svg {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+.add-passenger-button {
+    background: white;
+    color: var(--fk-teal);
+    border: 2px dashed var(--fk-teal);
+    padding: 16px;
+    border-radius: 8px;
+    width: 100%;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+    margin-top: 10px;
+}
+
+.add-passenger-button:hover {
+    background: #f0f9f9;
+    transform: translateY(-1px);
+}
+
+.passenger-type-badge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-left: 8px;
+}
+
+.type-adult {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.type-child {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.add-new-header-btn {
+    background: var(--fk-teal);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-text-mobile {
+    display: none;
+}
+
+.add-new-header-btn:hover {
+    background: #2d5c55;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(60, 122, 113, 0.2);
+}
+
+.add-new-header-btn svg {
+    margin-top: -1px;
+}
+
+@media (max-width: 768px) {
+    .add-new-header-btn {
+        padding: 6px 10px;
+        font-size: 10px;
+        gap: 4px;
+    }
+
+    .btn-text-desktop {
+        display: none;
+    }
+
+    .btn-text-mobile {
+        display: inline;
+    }
+
+    .add-new-header-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+
+.type-infant {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 768px) {
+    .passenger-card {
+        padding: 16px;
+    }
+}
+
+/* AUTOCOMPLETE STYLES */
+.autocomplete-container {
+    position: relative;
+    width: 100%;
+}
+
+.autocomplete-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    z-index: 50;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 4px;
+}
+
+.autocomplete-item {
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.1s ease;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.autocomplete-item:last-child {
+    border-bottom: none;
+}
+
+.autocomplete-item:hover {
+    background: #f0fdf4;
+    color: #166534;
+    font-weight: 500;
+}
+
+/* TERMS MODAL FOR PIRATES PARTY */
+.terms-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.terms-modal-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 750px;
+    max-height: 85vh;
+    border-radius: 12px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: termsFadeIn 0.3s ease;
+}
+
+@keyframes termsFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.terms-modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+}
+
+.terms-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f766e;
+}
+
+.terms-modal-close-btn {
+    background: none;
+    border: none;
+    color: #64748b;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.terms-modal-close-btn:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.terms-modal-body {
+    padding: 24px;
+    overflow-y: auto;
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.terms-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.terms-warning-box {
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+    padding: 16px;
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    color: #78350f;
+    margin-bottom: 24px;
+}
+
+.terms-section {
+    margin-bottom: 20px;
+}
+
+.terms-section h5 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f766e;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.terms-section p {
+    margin: 0 0 8px 0;
+}
+
+.terms-section ul {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+}
+
+.terms-section li {
+    margin-bottom: 4px;
+}
+
+.terms-declaration {
+    background: #f1f5f9;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-top: 24px;
+}
+
+.terms-modal-actions {
+    padding: 20px 24px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    background: #f8fafc;
+}
+
+.btn-terms-decline {
+    padding: 10px 20px;
+    border: 1.5px solid #cbd5e1;
+    background: #ffffff;
+    color: #475569;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-terms-decline:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.btn-terms-accept {
+    padding: 10px 24px;
+    border: none;
+    background: #0f766e;
+    color: #ffffff;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-terms-accept:hover {
+    background: #0d9488;
+}
+/* PREMIUM LOGIN BANNER UPGRADE */
+.guest-login-banner.premium-login-banner {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2), 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.guest-login-banner.premium-login-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.15) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.premium-icon-wrapper {
+    background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%) !important;
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.premium-icon {
+    color: #111827;
+}
+
+.guest-login-banner.premium-login-banner .banner-text h3 {
+    color: #f3e5ab;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+}
+
+.premium-sparkle {
+    color: #d4af37;
+    animation: sparkle-pulse 2s infinite ease-in-out;
+}
+
+.guest-login-banner.premium-login-banner .banner-text p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.banner-login-btn.premium-btn {
+    background: linear-gradient(135deg, #d4af37 0%, #f1c40f 100%);
+    color: #111827;
+    border: none;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    text-transform: uppercase;
+    font-size: 12px;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+
+.banner-login-btn.premium-btn:hover {
+    background: linear-gradient(135deg, #f1c40f 0%, #f9e596 100%);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.6);
+    color: #000;
+}
+
+@keyframes sparkle-pulse {
+    0%, 100% { opacity: 0.5; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.1); }
+}
+
+@media (max-width: 640px) {
+    .guest-login-banner.premium-login-banner {
+        align-items: center;
+        text-align: center;
+    }
+    .guest-login-banner.premium-login-banner .banner-text h3 {
+        justify-content: center;
+    }
+}

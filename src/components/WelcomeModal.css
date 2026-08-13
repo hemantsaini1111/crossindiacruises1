@@ -1,0 +1,274 @@
+/* =============================================
+   WELCOME MODAL – CrossIndia Cruises (PEARL SANCTUARY)
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&family=Outfit:wght@100;300;600;900&display=swap');
+
+/* ---------- The Sun-Drenched Stage ---------- */
+.wm-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: #ffffff;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Vibrant Ocean Atmosphere */
+.wm-ocean-bright {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    z-index: 0;
+}
+
+/* God Rays & Caustics */
+.wm-god-rays {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% -20%, rgba(255, 255, 255, 0.8) 0%, transparent 70%);
+    mask-image: repeating-linear-gradient(45deg, #000 0, #000 10%, transparent 10%, transparent 20%);
+    -webkit-mask-image: repeating-linear-gradient(45deg, #000 0, #000 10%, transparent 10%, transparent 20%);
+    opacity: 0.3;
+    animation: wm-rays-drift 20s infinite linear;
+}
+
+@keyframes wm-rays-drift {
+    from {
+        transform: translateX(-10%) rotate(0deg);
+    }
+
+    to {
+        transform: translateX(10%) rotate(5deg);
+    }
+}
+
+/* ---------- The Pearl Gates ---------- */
+.wm-pearl-wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 11000;
+    display: flex;
+    pointer-events: none;
+}
+
+.wm-pearl-gate {
+    flex: 1;
+    background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+    box-shadow: 0 0 100px rgba(0, 0, 0, 0.05);
+    pointer-events: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.wm-pearl-gate::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(45deg, transparent 40%, rgba(255, 255, 255, 0.8) 50%, transparent 60%);
+    animation: wm-shimmer 4s infinite;
+}
+
+@keyframes wm-shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/* ---------- The Crystal Plinth ---------- */
+.wm-crystal-plinth {
+    position: relative;
+    width: 90vw;
+    max-width: 600px;
+    padding: 80px 40px;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(40px) saturate(1.5);
+    -webkit-backdrop-filter: blur(40px) saturate(1.5);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow:
+        0 40px 100px rgba(0, 0, 0, 0.1),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    z-index: 10;
+}
+
+/* ---------- Boutique Typography ---------- */
+.wm-logo-resort {
+    width: 240px;
+    /* Huge & Visible */
+    height: auto;
+    margin-bottom: 50px;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.05));
+}
+
+.wm-greeting-line {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 300;
+    letter-spacing: 10px;
+    color: rgba(0, 0, 0, 0.4);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.wm-hero-identity {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 900;
+    color: #000000;
+    line-height: 0.9;
+    margin-bottom: 25px;
+    letter-spacing: -2px;
+    position: relative;
+}
+
+/* Light Sweep on Name */
+.wm-hero-identity::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    color: #3CA3AF;
+    clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);
+    animation: wm-text-sweep 6s infinite ease-in-out;
+}
+
+@keyframes wm-text-sweep {
+
+    0%,
+    10% {
+        clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);
+    }
+
+    50% {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    90%,
+    100% {
+        clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    }
+}
+
+.wm-resort-sentence {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(0, 0, 0, 0.6);
+    line-height: 1.6;
+    max-width: 400px;
+    margin-bottom: 60px;
+    letter-spacing: 1px;
+}
+
+/* ---------- The Liquid Pearl CTA ---------- */
+.wm-btn-resort {
+    background: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 22px 70px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.wm-btn-resort:hover {
+    padding: 22px 90px;
+    background: #3CA3AF;
+    transform: translateY(-5px);
+}
+
+/* ---------- Fine Details ---------- */
+.wm-nautical-tag {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 5px;
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+    .wm-crystal-plinth {
+        width: 92vw;
+        padding: 50px 25px;
+        border-radius: 15px;
+    }
+
+    .wm-logo-resort {
+        width: 180px;
+        margin-bottom: 35px;
+    }
+
+    .wm-greeting-line {
+        font-size: 0.65rem;
+        letter-spacing: 6px;
+        margin-bottom: 15px;
+    }
+
+    .wm-hero-identity {
+        font-size: 2.8rem;
+        letter-spacing: -1px;
+    }
+
+    .wm-resort-sentence {
+        font-size: 0.95rem;
+        margin-bottom: 40px;
+        max-width: 100%;
+    }
+
+    .wm-btn-resort {
+        padding: 18px 50px;
+        font-size: 0.75rem;
+        letter-spacing: 4px;
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .wm-nautical-tag {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .wm-crystal-plinth {
+        padding: 40px 20px;
+    }
+
+    .wm-logo-resort {
+        width: 150px;
+    }
+
+    .wm-hero-identity {
+        font-size: 2.1rem;
+    }
+
+    .wm-greeting-line {
+        letter-spacing: 4px;
+    }
+
+    .wm-resort-sentence {
+        font-size: 0.85rem;
+    }
+}

@@ -1,0 +1,484 @@
+.admin-booking-details-page {
+    padding: 24px;
+    background-color: #f8fafc;
+    min-height: calc(100vh - 80px);
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+}
+
+.abd-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.abd-header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.abd-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.abd-back-btn:hover {
+    color: #3b82f6;
+}
+
+.abd-header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.abd-meta {
+    font-size: 14px;
+    color: #64748b;
+    margin: 4px 0 0;
+}
+
+.abd-header-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.abd-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.abd-btn-primary {
+    background: #3b82f6;
+    color: white;
+}
+
+.abd-btn-primary:hover {
+    background: #2563eb;
+}
+
+.abd-btn-secondary {
+    background: white;
+    color: #475569;
+    border-color: #e2e8f0;
+}
+
+.abd-btn-secondary:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* Grid Layout */
+.abd-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 1024px) {
+    .abd-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.abd-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.abd-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Cards */
+.abd-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+}
+
+.abd-card-header {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    background: #ffffff;
+}
+
+.abd-card-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0;
+}
+
+.abd-card-content {
+    padding: 24px;
+}
+
+/* Info Grid */
+.abd-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.abd-info-row {
+    margin-bottom: 24px;
+}
+
+.abd-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.abd-info-item.full-width {
+    grid-column: 1 / -1;
+}
+
+.abd-info-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #64748b;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.abd-info-value {
+    font-size: 15px;
+    color: #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.abd-highlight {
+    font-size: 18px;
+    font-weight: 600;
+    color: #3b82f6;
+}
+
+.inline-icon {
+    color: #94a3b8;
+}
+
+/* Table */
+.abd-table-container {
+    overflow-x: auto;
+}
+
+.abd-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.abd-table th {
+    text-align: left;
+    padding: 12px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    text-transform: uppercase;
+}
+
+.abd-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    color: #334155;
+}
+
+.abd-table tr:last-child td {
+    border-bottom: none;
+}
+
+.abd-passenger-name {
+    font-weight: 500;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Sidebar Elements */
+.abd-status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.abd-status-row:last-child {
+    margin-bottom: 0;
+}
+
+.abd-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.abd-badge-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.abd-badge-warning {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.abd-badge-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.abd-badge-info {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.abd-badge-default {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.abd-payment-method-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+    color: #0f172a;
+}
+
+.abd-transaction-info {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.abd-transaction-info small {
+    display: block;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.abd-transaction-info code {
+    background: #f1f5f9;
+    padding: 4px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    color: #475569;
+}
+
+/* Customer Profile */
+.abd-customer-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.abd-avatar {
+    width: 48px;
+    height: 48px;
+    background: #eff6ff;
+    color: #3b82f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.abd-customer-profile h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.abd-customer-profile span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.abd-contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.abd-contact-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #475569;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.abd-contact-link:hover {
+    background: #f1f5f9;
+    color: #3b82f6;
+}
+
+/* Summary */
+.abd-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.abd-divider {
+    height: 1px;
+    background: #f1f5f9;
+    margin: 16px 0;
+}
+
+.abd-summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 18px;
+    color: #0f172a;
+}
+
+/* Alert */
+.abd-alert {
+    background: #fef2f2;
+    border: 1px solid #fee2e2;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 24px;
+}
+
+.abd-alert-title {
+    font-weight: 600;
+    color: #991b1b;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.abd-alert-body {
+    font-size: 14px;
+    color: #b91c1c;
+}
+
+/* Loading & Error */
+.abd-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    color: #64748b;
+    gap: 16px;
+}
+
+.abd-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid #e2e8f0;
+    border-top-color: #3b82f6;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.abd-error {
+    text-align: center;
+    padding: 48px 24px;
+}
+
+.abd-error h2 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.abd-error p {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    .admin-booking-details-page {
+        background: white !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        min-height: auto !important;
+    }
+
+    .abd-card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        margin-bottom: 15px !important;
+        page-break-inside: avoid;
+    }
+
+    .abd-grid {
+        display: block !important;
+    }
+
+    .abd-main,
+    .abd-sidebar {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "CrossIndia Cruises - India's First Verified Cruise Booking Platform",
+  "short_name": "CrossIndia Cruises",
+  "description": "CrossIndia Cruises is India's first verified cruise booking platform — connecting travellers to every cruise experience across India's coastline, rivers, and islands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111327",
+  "theme_color": "#111327",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}

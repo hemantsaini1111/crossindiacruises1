@@ -1,0 +1,28 @@
+.packages {
+  padding: 5rem 2rem;
+  background-color: #FFFCE5;
+}
+
+.packages-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.packages-title {
+  font-family: 'Quintessential', cursive;
+  font-size: 3rem;
+  color: #111327;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 400;
+}
+
+.packages-title span {
+  color: #1FA44C;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}

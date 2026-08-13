@@ -1,0 +1,668 @@
+/* SailPass Community — light, unified palette */
+
+:root {
+    --spc-bg: #ffffff;
+    --spc-white: #ffffff;
+    --spc-text: #334155;
+    --spc-heading: #1e3a5f;
+    --spc-muted: #64748b;
+    --spc-border: #e2e8f0;
+    --spc-gold: #c9a227;
+    --spc-gold-light: #f5eed6;
+}
+
+.spc-page {
+    background: var(--spc-bg);
+    color: var(--spc-text);
+    overflow-x: hidden;
+}
+
+.spc-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ── Typography ── */
+.spc-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--spc-gold);
+    margin: 0 0 12px;
+}
+
+.spc-section-head h2,
+.spc-intro-copy h2,
+.spc-quote-card h2 {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(1.85rem, 3.2vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.25;
+    margin: 0;
+    color: var(--spc-heading);
+}
+
+.spc-section-head {
+    margin-bottom: 40px;
+}
+
+.spc-section-head-center {
+    text-align: center;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 48px;
+}
+
+/* ── Hero ── */
+.spc-hero {
+    position: relative;
+    margin-top: 100px;
+    padding: 64px 0 72px;
+    background: var(--spc-white);
+    border-bottom: 1px solid var(--spc-border);
+    overflow: hidden;
+}
+
+.spc-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.12;
+    z-index: 0;
+}
+
+.spc-hero-overlay {
+    display: none;
+}
+
+.spc-hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 48px;
+    align-items: center;
+}
+
+.spc-hero-title {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 0 0 16px;
+    color: var(--spc-heading);
+}
+
+.spc-hero-tagline {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.55;
+    color: var(--spc-gold);
+    margin: 0 0 16px;
+    font-weight: 500;
+}
+
+.spc-hero-desc {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--spc-muted);
+    margin: 0 0 28px;
+    max-width: 520px;
+}
+
+.spc-hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ── Membership Card ── */
+.spc-card-showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.spc-card-frame {
+    width: 100%;
+    max-width: 340px;
+    padding: 24px;
+    background: var(--spc-bg);
+    border: 1px solid var(--spc-border);
+    border-radius: 12px;
+}
+
+.spc-membership-card {
+    aspect-ratio: 1.586 / 1;
+    border-radius: 12px;
+    padding: 24px 22px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background: linear-gradient(135deg, #4a6278 0%, #7a8fa3 45%, #5c7084 100%);
+    box-shadow: 0 12px 32px rgba(30, 58, 95, 0.15);
+    color: #fff;
+}
+
+.spc-membership-card--mini {
+    max-width: 260px;
+    padding: 18px 16px;
+}
+
+.spc-card-shine,
+.spc-card-noise {
+    display: none;
+}
+
+.spc-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.spc-card-chip {
+    width: 38px;
+    height: 28px;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #c9a227, #e8d48b);
+}
+
+.spc-card-chip::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.spc-card-brand {
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    opacity: 0.75;
+    text-transform: uppercase;
+}
+
+.spc-card-middle {
+    text-align: center;
+    padding: 6px 0;
+}
+
+.spc-card-tier {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 3.5vw, 1.75rem);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.spc-membership-card--mini .spc-card-tier {
+    font-size: 1.2rem;
+}
+
+.spc-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.spc-card-label {
+    display: block;
+    font-size: 0.48rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 2px;
+}
+
+.spc-card-value {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.spc-card-fee {
+    text-align: right;
+}
+
+.spc-card-free {
+    color: #f5eed6;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+}
+
+.spc-card-caption {
+    margin-top: 14px;
+    font-size: 0.82rem;
+    color: var(--spc-muted);
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* ── Buttons ── */
+.spc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 28px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.2s ease, border-color 0.2s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.spc-btn-primary {
+    background: var(--spc-gold);
+    color: #fff;
+}
+
+.spc-btn-primary:hover {
+    background: #b8921f;
+}
+
+.spc-btn-ghost {
+    background: transparent;
+    color: var(--spc-heading);
+    border-color: var(--spc-border);
+}
+
+.spc-btn-ghost:hover {
+    border-color: var(--spc-gold);
+    color: var(--spc-gold);
+}
+
+.spc-btn-lg {
+    padding: 15px 32px;
+}
+
+/* ── Sections ── */
+.spc-section {
+    padding: 72px 0;
+}
+
+.spc-intro {
+    background: var(--spc-white);
+}
+
+.spc-intro-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 56px;
+    align-items: start;
+}
+
+.spc-intro-copy p {
+    font-size: 1.02rem;
+    line-height: 1.8;
+    color: var(--spc-muted);
+    margin: 0 0 16px;
+}
+
+.spc-intro-highlight {
+    font-size: 1.05rem !important;
+    color: var(--spc-heading) !important;
+    font-weight: 500;
+    padding-left: 18px;
+    border-left: 3px solid var(--spc-gold);
+    margin-top: 24px !important;
+}
+
+.spc-intro-stats {
+    border: 1px solid var(--spc-border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--spc-white);
+}
+
+.spc-stat {
+    padding: 24px 28px;
+    border-bottom: 1px solid var(--spc-border);
+}
+
+.spc-stat:last-child {
+    border-bottom: none;
+}
+
+.spc-stat-num {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.75rem;
+    color: var(--spc-gold);
+    line-height: 1;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.spc-stat-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--spc-muted);
+}
+
+/* ── Why ── */
+.spc-why {
+    background: var(--spc-bg);
+}
+
+.spc-why-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.spc-why-block {
+    background: var(--spc-white);
+    padding: 36px 32px;
+    border-radius: 8px;
+    border: 1px solid var(--spc-border);
+}
+
+.spc-why-block-accent {
+    border-color: var(--spc-gold);
+    background: var(--spc-gold-light);
+}
+
+.spc-block-num {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--spc-border);
+    line-height: 1;
+    margin-bottom: 16px;
+}
+
+.spc-why-block-accent .spc-block-num {
+    color: rgba(201, 162, 39, 0.35);
+}
+
+.spc-why-block p {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--spc-muted);
+    margin: 0;
+}
+
+.spc-why-block-accent p {
+    color: var(--spc-text);
+}
+
+/* ── Benefits ── */
+.spc-benefits {
+    background: var(--spc-white);
+}
+
+.spc-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.spc-benefit-card {
+    background: var(--spc-bg);
+    border: 1px solid var(--spc-border);
+    border-radius: 8px;
+    padding: 28px 24px;
+}
+
+.spc-benefit-card:hover {
+    border-color: var(--spc-gold);
+}
+
+.spc-benefit-num {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: var(--spc-gold);
+    margin-bottom: 12px;
+}
+
+.spc-benefit-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--spc-heading);
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.spc-benefit-intro {
+    font-size: 0.86rem;
+    color: var(--spc-muted);
+    margin: 0 0 12px;
+    line-height: 1.5;
+}
+
+.spc-benefit-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.spc-benefit-card li {
+    font-size: 0.84rem;
+    color: var(--spc-muted);
+    line-height: 1.5;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--spc-border);
+}
+
+.spc-benefit-card li:last-child {
+    border-bottom: none;
+}
+
+/* ── Who Can Join ── */
+.spc-who {
+    background: var(--spc-gold-light);
+    border-top: 1px solid rgba(201, 162, 39, 0.2);
+    border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+}
+
+.spc-who-inner {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.spc-who-sub {
+    font-size: 1rem;
+    color: var(--spc-muted);
+    margin: 10px 0 0;
+}
+
+.spc-who-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 36px 0 32px;
+}
+
+.spc-who-tag {
+    padding: 8px 16px;
+    font-size: 0.84rem;
+    color: var(--spc-text);
+    border: 1px solid rgba(201, 162, 39, 0.35);
+    border-radius: 4px;
+    background: var(--spc-white);
+}
+
+.spc-who-free {
+    font-size: 1.1rem;
+    color: var(--spc-heading);
+    margin: 0;
+}
+
+.spc-who-free strong {
+    color: var(--spc-gold);
+    font-size: 1.2rem;
+}
+
+/* ── Philosophy ── */
+.spc-philosophy {
+    background: var(--spc-bg);
+}
+
+.spc-philosophy-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.spc-quote-card {
+    background: var(--spc-white);
+    border: 1px solid var(--spc-border);
+    border-radius: 8px;
+    padding: 40px 36px;
+}
+
+.spc-quote-card-accent {
+    border-color: var(--spc-gold);
+    border-top: 3px solid var(--spc-gold);
+}
+
+.spc-quote-card p {
+    font-size: 0.98rem;
+    line-height: 1.8;
+    color: var(--spc-muted);
+    margin: 16px 0 0;
+}
+
+.spc-quote-card h2 {
+    margin-top: 2px;
+}
+
+/* ── CTA ── */
+.spc-cta {
+    padding: 72px 0 96px;
+    background: var(--spc-white);
+}
+
+.spc-cta-layout {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: center;
+    background: var(--spc-bg);
+    border: 1px solid var(--spc-border);
+    border-radius: 12px;
+    padding: 48px 52px;
+}
+
+.spc-cta-copy h2 {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+    color: var(--spc-heading);
+    margin: 0 0 12px;
+    font-weight: 400;
+}
+
+.spc-cta-copy p {
+    font-size: 0.98rem;
+    color: var(--spc-muted);
+    line-height: 1.65;
+    margin: 0 0 24px;
+    max-width: 420px;
+}
+
+.spc-cta-card-mini {
+    flex-shrink: 0;
+    padding: 16px;
+    background: var(--spc-white);
+    border: 1px solid var(--spc-border);
+    border-radius: 10px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .spc-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .spc-hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .spc-hero-actions {
+        justify-content: center;
+    }
+
+    .spc-intro-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .spc-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .spc-cta-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 32px;
+    }
+
+    .spc-cta-copy p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .spc-cta-card-mini {
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .spc-hero {
+        margin-top: 80px;
+        padding: 48px 0 56px;
+    }
+
+    .spc-section {
+        padding: 56px 0;
+    }
+
+    .spc-why-split,
+    .spc-philosophy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spc-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spc-hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .spc-btn {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .spc-cta {
+        padding-bottom: 72px;
+    }
+}

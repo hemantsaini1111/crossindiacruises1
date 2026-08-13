@@ -1,0 +1,285 @@
+.sailpass-promo {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.sailpass-promo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(3px 3px at 20% 30%, #d4af37, transparent),
+        radial-gradient(3px 3px at 60% 70%, #d4af37, transparent),
+        radial-gradient(2px 2px at 50% 50%, #d4af37, transparent);
+    background-size: 200% 200%;
+    animation: sailpass-promo-particles 20s ease infinite;
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+@keyframes sailpass-promo-particles {
+    0%, 100% { background-position: 0% 0%, 100% 100%, 50% 50%; }
+    50% { background-position: 100% 0%, 0% 100%, 50% 50%; }
+}
+
+.sailpass-promo-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.sailpass-promo-content {
+    color: #ffffff;
+}
+
+.sailpass-promo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.sailpass-promo-title {
+    font-size: 64px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 16px 0;
+    line-height: 1.1;
+}
+
+.sailpass-promo-subtitle {
+    font-size: 24px;
+    color: #d4af37;
+    font-weight: 600;
+    margin: 0 0 24px 0;
+}
+
+.sailpass-promo-description {
+    font-size: 18px;
+    color: #e5e7eb;
+    line-height: 1.7;
+    margin: 0 0 32px 0;
+}
+
+.sailpass-promo-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.sailpass-promo-benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.sailpass-promo-benefit-icon {
+    color: #d4af37;
+    flex-shrink: 0;
+}
+
+.sailpass-promo-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.sailpass-promo-button-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.sailpass-promo-button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+.sailpass-promo-button-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 16px 32px;
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.sailpass-promo-button-secondary:hover {
+    background: rgba(212, 175, 55, 0.1);
+    border-color: #f4d03f;
+}
+
+.sailpass-promo-note {
+    padding: 16px 24px;
+    background: rgba(212, 175, 55, 0.1);
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+}
+
+.sailpass-promo-note p {
+    margin: 0;
+    font-size: 16px;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+.sailpass-promo-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.sailpass-promo-card-preview {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+.sailpass-promo-card-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.3) 0%, transparent 70%);
+    border-radius: 20px;
+    animation: sailpass-promo-glow 3s ease-in-out infinite;
+}
+
+@keyframes sailpass-promo-glow {
+    0%, 100% { opacity: 0.5; transform: translate(-50%, -50%) scale(1); }
+    50% { opacity: 0.8; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+.sailpass-promo-card {
+    position: relative;
+    z-index: 1;
+    aspect-ratio: 1.586 / 1;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 2px solid #d4af37;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.sailpass-promo-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.sailpass-promo-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.sailpass-promo-card-tier {
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.sailpass-promo-card-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.sailpass-promo-card-id {
+    font-size: 12px;
+    color: #d4af37;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 968px) {
+    .sailpass-promo-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .sailpass-promo-title {
+        font-size: 48px;
+    }
+
+    .sailpass-promo-visual {
+        order: -1;
+    }
+
+    .sailpass-promo-card-preview {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .sailpass-promo {
+        padding: 60px 20px;
+    }
+
+    .sailpass-promo-title {
+        font-size: 36px;
+    }
+
+    .sailpass-promo-subtitle {
+        font-size: 20px;
+    }
+
+    .sailpass-promo-description {
+        font-size: 16px;
+    }
+
+    .sailpass-promo-cta {
+        flex-direction: column;
+    }
+
+    .sailpass-promo-button-primary,
+    .sailpass-promo-button-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+}

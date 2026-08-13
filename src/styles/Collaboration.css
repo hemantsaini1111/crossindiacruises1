@@ -1,0 +1,208 @@
+:root {
+    --collab-bg: #0f172a;
+    --collab-text: #e2e8f0;
+    --collab-primary: #3b82f6;
+    --collab-primary-glow: rgba(59, 130, 246, 0.5);
+    --collab-secondary: #10b981;
+    --collab-accent: #f59e0b;
+    --collab-card-bg: rgba(30, 41, 59, 0.7);
+    --collab-glass-border: rgba(255, 255, 255, 0.1);
+    --collab-font-main: 'Outfit', sans-serif;
+    --collab-font-display: 'Playfair Display', serif;
+}
+
+.collaboration-page {
+    background-color: var(--collab-bg);
+    color: var(--collab-text);
+    font-family: var(--collab-font-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.collaboration-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Hero Section */
+.collab-hero {
+    position: relative;
+    padding: 8rem 0 6rem;
+    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.15), transparent 40%),
+        radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.1), transparent 40%);
+    text-align: center;
+}
+
+.collab-hero h1 {
+    font-family: var(--collab-font-display);
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.collab-subtitle {
+    font-size: 1.25rem;
+    color: var(--collab-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.collab-tagline {
+    font-size: 1.5rem;
+    color: #94a3b8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Glass Cards */
+.collab-card {
+    background: var(--collab-card-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--collab-glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collab-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Sections */
+.collab-section {
+    padding: 6rem 0;
+}
+
+.collab-section-title {
+    font-family: var(--collab-font-display);
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: #fff;
+}
+
+/* Features Grid */
+.collab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.collab-feature-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(59, 130, 246, 0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--collab-primary);
+    margin-bottom: 1.5rem;
+}
+
+.collab-feature-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+/* Form Section */
+.collab-form-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid var(--collab-glass-border);
+    border-radius: 20px;
+    padding: 3rem;
+}
+
+.collab-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.collab-label {
+    display: block;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.collab-input,
+.collab-select,
+.collab-textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid var(--collab-glass-border);
+    border-radius: 8px;
+    color: #fff;
+    font-family: var(--collab-font-main);
+    transition: all 0.3s ease;
+}
+
+.collab-input:focus,
+.collab-select:focus,
+.collab-textarea:focus {
+    outline: none;
+    border-color: var(--collab-primary);
+    box-shadow: 0 0 0 2px var(--collab-primary-glow);
+}
+
+.collab-radio-group {
+    display: flex;
+    gap: 2rem;
+}
+
+.collab-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.collab-submit-btn {
+    width: 100%;
+    padding: 1.25rem;
+    background: linear-gradient(135deg, var(--collab-primary), #2563eb);
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.collab-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px var(--collab-primary-glow);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .collab-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .collab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collab-form-container {
+        padding: 1.5rem;
+    }
+}

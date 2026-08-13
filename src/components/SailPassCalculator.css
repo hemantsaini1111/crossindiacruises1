@@ -1,0 +1,563 @@
+/* SailPassCalculator-Premium.css */
+
+.sailpass-calculator {
+    background: var(--light-bg, #ffffff);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+    padding: 60px;
+    margin: 40px 0;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+@media (max-width: 1200px) {
+    .sailpass-calculator {
+        padding: 40px;
+    }
+
+    .sailpass-calculator-select,
+    .sailpass-calculator-input {
+        padding: 14px;
+    }
+
+    .sailpass-calculator-result-row span:first-child {
+        font-size: 1rem;
+    }
+
+    .sailpass-calculator-discounted {
+        font-size: 1.5rem;
+    }
+}
+
+
+
+.sailpass-calculator-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sailpass-calculator-icon {
+    color: var(--gold-primary);
+}
+
+.sailpass-calculator-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+    color: var(--text-main, #0f172a);
+    margin: 0;
+}
+
+
+.sailpass-calculator-inputs {
+    display: grid;
+    grid-template-columns: 2.2fr 0.8fr 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+@media (max-width: 1200px) {
+    .sailpass-calculator-inputs {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .sailpass-calculator-inputs {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .sailpass-calculator-input-group:first-child {
+        grid-column: span 2;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .sailpass-calculator-inputs {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sailpass-calculator-input-group:first-child {
+        grid-column: span 1;
+    }
+}
+
+
+.sailpass-calculator-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sailpass-calculator-input-group label {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--gold-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.sailpass-calculator-select,
+.sailpass-calculator-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    color: var(--text-main, #0f172a);
+    background: rgba(0, 0, 0, 0.02);
+    transition: all 0.4s ease;
+}
+
+.sailpass-calculator-select {
+    padding-right: 35px;
+}
+
+
+
+.sailpass-calculator-select:focus,
+.sailpass-calculator-input:focus {
+    outline: none;
+    border-color: var(--gold-primary);
+    background: rgba(0, 0, 0, 0.04);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.sailpass-calculator-results {
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 4px;
+    padding: 40px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.sailpass-calculator-result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sailpass-calculator-result-row:last-child {
+    border-bottom: none;
+}
+
+.sailpass-calculator-result-row span:first-child {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+.sailpass-calculator-original {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.3);
+    text-decoration: line-through;
+}
+
+.sailpass-calculator-discounted {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--text-main, #0f172a);
+}
+
+.sailpass-calculator-savings {
+    margin-top: 15px;
+    padding-top: 25px;
+    border-top: 2px solid var(--gold-primary) !important;
+}
+
+.sailpass-calculator-savings span:first-child {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-weight: 500;
+    color: var(--text-main, #0f172a);
+}
+
+
+.sailpass-calculator-savings-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    color: var(--gold-primary);
+}
+
+
+.sailpass-calculator-message {
+    padding: 25px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.sailpass-calculator-message p {
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.sailpass-calculator-net-positive {
+    color: var(--gold-primary);
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* Breakpoints already handled above or below */
+
+
+/* Mobile Responsive Styles - Desktop views remain untouched */
+@media (max-width: 768px) {
+    .sailpass-calculator {
+        padding: 35px 20px;
+        margin: 30px 0;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .sailpass-calculator-header {
+        gap: 12px;
+        margin-bottom: 35px;
+        padding-bottom: 20px;
+    }
+
+    .sailpass-calculator-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .sailpass-calculator-title {
+        font-size: 1.6rem;
+    }
+
+    .sailpass-calculator-inputs {
+        gap: 25px;
+        margin-bottom: 35px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-input-group {
+        gap: 12px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-input-group label {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+    }
+
+    .sailpass-calculator-select,
+    .sailpass-calculator-input {
+        padding: 14px;
+        font-size: 0.9rem;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-results {
+        padding: 30px 20px;
+        margin-bottom: 25px;
+    }
+
+    .sailpass-calculator-result-row {
+        flex-direction: row;
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .sailpass-calculator-result-row span:first-child {
+        font-size: 0.95rem;
+    }
+
+    .sailpass-calculator-original {
+        font-size: 1.1rem;
+    }
+
+    .sailpass-calculator-discounted {
+        font-size: 1.5rem;
+    }
+
+    .sailpass-calculator-savings {
+        margin-top: 12px;
+        padding-top: 20px;
+    }
+
+    .sailpass-calculator-savings span:first-child {
+        font-size: 1.3rem;
+        gap: 10px;
+    }
+
+    .sailpass-calculator-savings-amount {
+        font-size: 2rem;
+    }
+
+    .sailpass-calculator-message {
+        padding: 20px 0;
+    }
+
+    .sailpass-calculator-message p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .sailpass-calculator-footer {
+        width: 100%;
+        padding: 0;
+    }
+
+    .sailpass-calculator-calculate-btn {
+        padding: 14px 24px;
+        font-size: 0.9rem;
+        letter-spacing: 1.5px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    .sailpass-calculator-calculate-btn svg {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .sailpass-calculator {
+        padding: 30px 16px;
+        margin: 25px 0;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .sailpass-calculator-header {
+        margin-bottom: 30px;
+        padding-bottom: 18px;
+    }
+
+    .sailpass-calculator-title {
+        font-size: 1.4rem;
+    }
+
+    .sailpass-calculator-inputs {
+        gap: 20px;
+        margin-bottom: 30px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-input-group label {
+        font-size: 0.75rem;
+    }
+
+    .sailpass-calculator-select,
+    .sailpass-calculator-input {
+        padding: 12px;
+        font-size: 0.85rem;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-results {
+        padding: 25px 16px;
+        margin-bottom: 20px;
+    }
+
+    .sailpass-calculator-result-row {
+        padding: 14px 0;
+        flex-wrap: wrap;
+    }
+
+    .sailpass-calculator-result-row span:first-child {
+        font-size: 0.9rem;
+    }
+
+    .sailpass-calculator-original {
+        font-size: 1rem;
+    }
+
+    .sailpass-calculator-discounted {
+        font-size: 1.3rem;
+    }
+
+    .sailpass-calculator-savings span:first-child {
+        font-size: 1.2rem;
+    }
+
+    .sailpass-calculator-savings-amount {
+        font-size: 1.8rem;
+    }
+
+    .sailpass-calculator-message p {
+        font-size: 0.9rem;
+    }
+
+    .sailpass-calculator-footer {
+        width: 100%;
+        padding: 0;
+    }
+
+    .sailpass-calculator-calculate-btn {
+        padding: 12px 20px;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    .sailpass-calculator-calculate-btn svg {
+        width: 14px;
+        height: 14px;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .sailpass-calculator {
+        padding: 25px 14px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .sailpass-calculator-title {
+        font-size: 1.25rem;
+    }
+
+    .sailpass-calculator-inputs {
+        gap: 18px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-select,
+    .sailpass-calculator-input {
+        padding: 11px;
+        font-size: 0.8rem;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sailpass-calculator-results {
+        padding: 22px 14px;
+    }
+
+    .sailpass-calculator-discounted {
+        font-size: 1.2rem;
+    }
+
+    .sailpass-calculator-savings-amount {
+        font-size: 1.6rem;
+    }
+
+    .sailpass-calculator-message p {
+        font-size: 0.85rem;
+    }
+
+    .sailpass-calculator-footer {
+        width: 100%;
+        padding: 0;
+    }
+
+    .sailpass-calculator-calculate-btn {
+        padding: 11px 18px;
+        font-size: 0.8rem;
+        letter-spacing: 0.8px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        white-space: nowrap;
+    }
+
+    .sailpass-calculator-calculate-btn svg {
+        width: 13px;
+        height: 13px;
+        flex-shrink: 0;
+    }
+}
+
+.sailpass-calculator-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sailpass-calculator-calculate-btn {
+    background: var(--gold-gradient);
+    color: #000;
+    border: none;
+    padding: 16px 40px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.sailpass-calculator-calculate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.3);
+    filter: brightness(1.05);
+}
+
+.sailpass-calculator-calculate-btn svg {
+    transition: transform 0.4s ease;
+}
+
+.sailpass-calculator-calculate-btn:hover svg {
+    transform: translateX(5px);
+}
+
+.sailpass-calculator-results.show {
+    animation: slideDownFade 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes slideDownFade {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

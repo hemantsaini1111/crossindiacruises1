@@ -1,0 +1,1261 @@
+/* SailPassLanding-Premium.css */
+
+:root {
+    --gold-primary: #D4AF37;
+    --gold-secondary: #FFD700;
+    --gold-tertiary: #B8860B;
+    --gold-gradient: linear-gradient(135deg, #FFD700 0%, #D4AF37 50%, #B8860B 100%);
+    --gold-shimmer: linear-gradient(90deg,
+            rgba(255, 215, 0, 0) 0%,
+            rgba(255, 215, 0, 0.4) 50%,
+            rgba(255, 215, 0, 0) 100%);
+    --light-bg: #ffffff;
+    --light-surface: #f8fafc;
+    --text-muted: #64748b;
+    --text-main: #0f172a;
+}
+
+.sailpass-landing {
+    background-color: var(--light-bg);
+    color: var(--text-main);
+    overflow-x: hidden;
+    position: relative;
+    background-image:
+        radial-gradient(circle at 0% 0%, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 100% 100%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+}
+
+.sailpass-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* 1. HERO SECTION */
+.sailpass-hero {
+    position: relative;
+    height: 80vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    /* Immersive look */
+
+
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-image: url('../assets/andaman/a12.jpg');
+    overflow: hidden;
+}
+
+.sailpass-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+
+
+.sailpass-hero-content {
+    position: relative;
+    z-index: 5;
+    color: #ffffff;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+
+.sailpass-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.9rem;
+    letter-spacing: 6px;
+    margin-bottom: 25px;
+    font-weight: 500;
+    color: var(--gold-primary);
+    text-transform: uppercase;
+    padding: 10px 25px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    background: rgba(212, 175, 55, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.sailpass-hero-title {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(4rem, 8vw, 7rem);
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 25px;
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.4)) drop-shadow(0 5px 10px rgba(0, 0, 0, 0.3)); */
+}
+
+
+.sailpass-hero-subtitle {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.4rem;
+    line-height: 1.6;
+    color: #ffffff;
+    max-width: 750px;
+    margin: 0 auto;
+    font-weight: 500;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+}
+
+
+
+.sailpass-hero-underline {
+    width: 200px;
+    height: 1px;
+    background: var(--gold-gradient);
+    margin: 40px auto 0;
+    box-shadow: 0 0 10px var(--gold-primary);
+}
+
+.sailpass-hero-cta {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.sailpass-btn-primary {
+    background: var(--gold-gradient);
+    color: #000;
+    border: none;
+    padding: 18px 40px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+}
+
+.sailpass-btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.5);
+    filter: brightness(1.1);
+}
+
+.sailpass-btn-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 18px 40px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(10px);
+}
+
+.sailpass-btn-secondary:hover {
+    background: rgba(0, 0, 0, 0.05);
+    border-color: var(--text-main);
+}
+
+/* 2. TIERS SECTION */
+.sailpass-tiers-section {
+    padding: 120px 0 60px;
+    background: var(--light-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.sailpass-tiers-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.03) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+.sailpass-tiers-section::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.sailpass-section-header {
+    text-align: center;
+    margin-bottom: 90px;
+    position: relative;
+    z-index: 1;
+}
+
+.sailpass-section-label {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    color: var(--gold-primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.sailpass-section-label::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 1px;
+    background: var(--gold-primary);
+}
+
+.sailpass-section-title {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(2.8rem, 5.5vw, 4rem);
+    color: var(--text-main);
+    line-height: 1.2;
+    font-weight: 400;
+}
+
+.sailpass-section-subtitle {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 15px auto 0;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.sailpass-tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sailpass-tiers-cta {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.sailpass-join-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 50px;
+    background: var(--gold-gradient);
+    color: #000;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-radius: 2px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+}
+
+.sailpass-join-button:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.4);
+    filter: brightness(1.1);
+}
+
+/* 3. CALCULATOR SECTION */
+.sailpass-calculator-section {
+    padding: 140px 0;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.calculator-decor-top {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 250px;
+    opacity: 0.4;
+    pointer-events: none;
+    transform: rotate(-15deg);
+    z-index: 0;
+}
+
+.calculator-decor-bottom {
+    position: absolute;
+    bottom: -60px;
+    right: -60px;
+    width: 400px;
+    opacity: 0.5;
+    pointer-events: none;
+    transform: rotate(10deg);
+    z-index: 0;
+}
+
+.sailpass-calculator-section .sailpass-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* 4. HOW IT WORKS */
+.sailpass-how-it-works {
+    padding: 140px 0;
+    background: var(--light-bg);
+}
+
+.sailpass-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.sailpass-step {
+    position: relative;
+    padding: 60px 40px;
+    background: var(--light-surface);
+    border-radius: 4px;
+    transition: all 0.5s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    text-align: center;
+    overflow: hidden;
+}
+
+.sailpass-step::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--gold-shimmer);
+    transition: 0.5s;
+    pointer-events: none;
+}
+
+.sailpass-step:hover::before {
+    left: 100%;
+}
+
+.sailpass-step:hover {
+    transform: translateY(-15px);
+    border-color: var(--gold-primary);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+
+.sailpass-step-number {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    color: rgba(212, 175, 55, 0.05);
+    font-weight: 700;
+}
+
+.sailpass-step-icon-box {
+    width: 80px;
+    height: 80px;
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-primary);
+    margin: 0 auto 35px;
+    transition: all 0.4s ease;
+}
+
+.sailpass-step:hover .sailpass-step-icon-box {
+    background: var(--gold-primary);
+    color: #000;
+    box-shadow: 0 0 20px var(--gold-primary);
+}
+
+.sailpass-step-title {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.8rem;
+    color: var(--text-main);
+    margin-bottom: 25px;
+}
+
+.sailpass-step-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* 5. FAQ SECTION */
+.sailpass-faq-section {
+    padding: 140px 0;
+    background: var(--light-surface);
+    position: relative;
+    overflow: hidden;
+}
+
+.faq-decor-top {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    width: 350px;
+    opacity: 0.4;
+    pointer-events: none;
+    /* transform: rotate(15deg); */
+    z-index: 0;
+}
+
+.faq-decor-bottom {
+    position: absolute;
+    bottom: 80px;
+    right: -10px;
+    width: 250px;
+    opacity: 0.5;
+    pointer-events: none;
+    transform: rotate(10deg);
+    z-index: 0;
+}
+
+.sailpass-faq-section .sailpass-container {
+    position: relative;
+    z-index: 1;
+}
+
+.sailpass-faq-list {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sailpass-faq-item {
+    background: var(--light-bg);
+    border-radius: 4px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.4s ease;
+}
+
+.sailpass-faq-item:hover {
+    border-color: var(--gold-primary);
+}
+
+/* Terms & Conditions Section */
+.sailpass-terms-section {
+    padding: 80px 0 240px;
+    background: var(--light-bg);
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.sailpass-terms-section .sailpass-section-header {
+    margin-bottom: 32px;
+}
+
+.sailpass-terms-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.sailpass-terms-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.85;
+}
+
+.sailpass-terms-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 16px;
+}
+
+.sailpass-terms-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 8px;
+    height: 8px;
+    background: var(--gold-primary);
+    border-radius: 50%;
+}
+
+.sailpass-terms-list li:last-child {
+    margin-bottom: 0;
+}
+
+.sailpass-faq-question {
+    width: 100%;
+    padding: 30px 40px;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    text-align: left;
+    font-family: 'Quintessential', cursive;
+    font-size: 1.3rem;
+    color: var(--text-main);
+    font-weight: 400;
+}
+
+.sailpass-faq-icon {
+    color: var(--gold-primary);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sailpass-faq-icon.open {
+    transform: rotate(180deg);
+}
+
+.sailpass-faq-answer {
+    padding: 0 40px 30px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+    .sailpass-tiers-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 800px;
+    }
+
+    .sailpass-steps {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+/* Mobile Responsive Styles - Desktop views remain untouched */
+@media (max-width: 768px) {
+    .sailpass-container {
+        padding: 0 20px;
+    }
+
+    .sailpass-hero {
+        height: 50vh;
+        min-height: 400px;
+        margin-top: 70px;
+        background-attachment: scroll;
+    }
+
+    .sailpass-hero-content {
+        padding: 0 16px;
+    }
+
+    .sailpass-hero-badge {
+        font-size: 0.7rem;
+        letter-spacing: 3px;
+        padding: 8px 16px;
+        margin-bottom: 20px;
+    }
+
+    .sailpass-hero-title {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        line-height: 1.1;
+    }
+
+    .sailpass-hero-subtitle {
+        font-size: 1rem;
+        line-height: 1.5;
+        margin-bottom: 0;
+    }
+
+    .sailpass-hero-cta {
+        flex-direction: row;
+        gap: 12px;
+        margin-top: 35px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .sailpass-btn-primary,
+    .sailpass-btn-secondary {
+        padding: 14px 20px;
+        font-size: 0.9rem;
+        letter-spacing: 1.5px;
+        flex: 1;
+        min-width: 140px;
+        max-width: 200px;
+        justify-content: center;
+    }
+
+    .sailpass-btn-primary {
+        white-space: nowrap;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+        gap: 8px;
+    }
+
+    .sailpass-btn-primary svg {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+    }
+
+    .sailpass-hero-underline {
+        width: 150px;
+        margin: 30px auto 0;
+    }
+
+    /* Tiers Section */
+    .sailpass-tiers-section {
+        padding: 60px 0 40px;
+    }
+
+    .sailpass-section-header {
+        margin-bottom: 50px;
+    }
+
+    .sailpass-section-label {
+        font-size: 0.7rem;
+        letter-spacing: 4px;
+        margin-bottom: 15px;
+    }
+
+    .sailpass-section-title {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .sailpass-section-subtitle {
+        font-size: 0.95rem;
+        margin-top: 12px;
+        line-height: 1.5;
+    }
+
+    .sailpass-tiers-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* Calculator Section */
+    .sailpass-calculator-section {
+        padding: 60px 0;
+    }
+
+    .calculator-decor-top,
+    .calculator-decor-bottom {
+        display: none;
+    }
+
+    /* How It Works */
+    .sailpass-how-it-works {
+        padding: 60px 0;
+    }
+
+    .sailpass-steps {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        max-width: 100%;
+    }
+
+    .sailpass-step {
+        padding: 35px 25px;
+    }
+
+    .sailpass-step-number {
+        font-size: 3.5rem;
+        top: 15px;
+        right: 20px;
+    }
+
+    .sailpass-step-icon-box {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 25px;
+    }
+
+    .sailpass-step-icon-box svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .sailpass-step-title {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+    }
+
+    .sailpass-step-description {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    /* FAQ Section */
+    .sailpass-faq-section {
+        padding: 60px 0;
+    }
+
+    .faq-decor-top,
+    .faq-decor-bottom {
+        display: none;
+    }
+
+    .sailpass-faq-list {
+        max-width: 100%;
+    }
+
+    .sailpass-faq-item {
+        margin-bottom: 15px;
+    }
+
+    .sailpass-faq-question {
+        padding: 20px 16px;
+        font-size: 1rem;
+        gap: 12px;
+    }
+
+    .sailpass-faq-icon {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+    }
+
+    .sailpass-faq-answer {
+        padding: 0 16px 20px;
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 480px) {
+    .sailpass-container {
+        padding: 0 16px;
+    }
+
+    .sailpass-hero {
+        height: 45vh;
+        min-height: 350px;
+        margin-top: 60px;
+    }
+
+    .sailpass-hero-content {
+        padding: 0 12px;
+    }
+
+    .sailpass-hero-badge {
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+        padding: 6px 12px;
+        margin-bottom: 15px;
+    }
+
+    .sailpass-hero-title {
+        font-size: 3rem;
+        margin-bottom: 15px;
+    }
+
+    .sailpass-hero-subtitle {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .sailpass-hero-cta {
+        margin-top: 30px;
+        gap: 10px;
+        flex-direction: row;
+    }
+
+    .sailpass-btn-primary,
+    .sailpass-btn-secondary {
+        padding: 12px 18px;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        flex: 1;
+        min-width: 120px;
+        max-width: 180px;
+    }
+
+    .sailpass-btn-primary {
+        white-space: nowrap;
+        font-size: 0.75rem;
+        letter-spacing: 0.8px;
+        gap: 6px;
+    }
+
+    .sailpass-btn-primary svg {
+        width: 14px;
+        height: 14px;
+        flex-shrink: 0;
+    }
+
+    .sailpass-hero-underline {
+        width: 120px;
+        margin: 25px auto 0;
+    }
+
+    /* Tiers Section */
+    .sailpass-tiers-section {
+        padding: 50px 0 35px;
+    }
+
+    .sailpass-section-header {
+        margin-bottom: 40px;
+    }
+
+    .sailpass-section-label {
+        font-size: 0.65rem;
+        letter-spacing: 3px;
+        margin-bottom: 12px;
+    }
+
+    .sailpass-section-title {
+        font-size: 1.7rem;
+    }
+
+    .sailpass-section-subtitle {
+        font-size: 0.85rem;
+        margin-top: 10px;
+    }
+
+    .sailpass-tiers-grid {
+        gap: 20px;
+    }
+
+    /* Calculator Section */
+    .sailpass-calculator-section {
+        padding: 50px 0;
+    }
+
+    /* How It Works */
+    .sailpass-how-it-works {
+        padding: 50px 0;
+    }
+
+    .sailpass-steps {
+        gap: 25px;
+    }
+
+    .sailpass-step {
+        padding: 30px 20px;
+    }
+
+    .sailpass-step-number {
+        font-size: 3rem;
+        top: 12px;
+        right: 15px;
+    }
+
+    .sailpass-step-icon-box {
+        width: 55px;
+        height: 55px;
+        margin-bottom: 20px;
+    }
+
+    .sailpass-step-icon-box svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .sailpass-step-title {
+        font-size: 1.25rem;
+        margin-bottom: 12px;
+    }
+
+    .sailpass-step-description {
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    /* FAQ Section */
+    .sailpass-faq-section {
+        padding: 50px 0;
+    }
+
+    .sailpass-faq-item {
+        margin-bottom: 12px;
+    }
+
+    .sailpass-faq-question {
+        padding: 18px 14px;
+        font-size: 0.9rem;
+        gap: 10px;
+    }
+
+    .sailpass-faq-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .sailpass-faq-answer {
+        padding: 0 14px 18px;
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 400px) {
+    .sailpass-container {
+        padding: 0 12px;
+    }
+
+    .sailpass-hero {
+        height: 40vh;
+        min-height: 300px;
+        margin-top: 55px;
+    }
+
+    .sailpass-hero-badge {
+        font-size: 0.6rem;
+        letter-spacing: 1.5px;
+        padding: 5px 10px;
+    }
+
+    .sailpass-hero-title {
+        font-size: 2.5rem;
+    }
+
+    .sailpass-hero-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .sailpass-hero-cta {
+        gap: 8px;
+        flex-direction: row;
+    }
+
+    .sailpass-btn-primary,
+    .sailpass-btn-secondary {
+        padding: 11px 16px;
+        font-size: 0.8rem;
+        flex: 1;
+        min-width: 110px;
+        max-width: 160px;
+    }
+
+    .sailpass-btn-primary {
+        white-space: nowrap;
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+        gap: 5px;
+    }
+
+    .sailpass-btn-primary svg {
+        width: 12px;
+        height: 12px;
+        flex-shrink: 0;
+    }
+
+    .sailpass-tiers-section {
+        padding: 40px 0 30px;
+    }
+
+    .sailpass-section-header {
+        margin-bottom: 35px;
+    }
+
+    .sailpass-section-label {
+        font-size: 0.6rem;
+    }
+
+    .sailpass-section-title {
+        font-size: 1.5rem;
+    }
+
+    .sailpass-section-subtitle {
+        font-size: 0.8rem;
+    }
+
+    .sailpass-calculator-section {
+        padding: 40px 0;
+    }
+
+    .sailpass-how-it-works {
+        padding: 40px 0;
+    }
+
+    .sailpass-step {
+        padding: 25px 16px;
+    }
+
+    .sailpass-step-number {
+        font-size: 2.5rem;
+    }
+
+    .sailpass-step-icon-box {
+        width: 50px;
+        height: 50px;
+    }
+
+    .sailpass-step-title {
+        font-size: 1.15rem;
+    }
+
+    .sailpass-step-description {
+        font-size: 0.8rem;
+    }
+
+    .sailpass-faq-section {
+        padding: 40px 0;
+    }
+
+    .sailpass-faq-question {
+        padding: 16px 12px;
+        font-size: 0.85rem;
+    }
+
+    .sailpass-faq-answer {
+        padding: 0 12px 16px;
+        font-size: 0.8rem;
+    }
+}
+
+/* HERO PARTICLES & ACCENTS */
+.sailpass-hero-particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.particle {
+    position: absolute;
+    background: var(--gold-primary);
+    border-radius: 50%;
+    opacity: 0.3;
+    filter: blur(2px);
+    animation: float-particle linear infinite;
+}
+
+@keyframes float-particle {
+    0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.5;
+    }
+
+    90% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-10vh) translateX(20px);
+        opacity: 0;
+    }
+}
+
+/* Generate 20 variants of particles */
+.p0 {
+    width: 4px;
+    height: 4px;
+    left: 5%;
+    animation-duration: 20s;
+    animation-delay: 0s;
+}
+
+.p1 {
+    width: 3px;
+    height: 3px;
+    left: 15%;
+    animation-duration: 25s;
+    animation-delay: 2s;
+}
+
+.p2 {
+    width: 5px;
+    height: 5px;
+    left: 25%;
+    animation-duration: 18s;
+    animation-delay: 4s;
+}
+
+.p3 {
+    width: 2px;
+    height: 2px;
+    left: 35%;
+    animation-duration: 30s;
+    animation-delay: 1s;
+}
+
+.p4 {
+    width: 4px;
+    height: 4px;
+    left: 45%;
+    animation-duration: 22s;
+    animation-delay: 5s;
+}
+
+.p5 {
+    width: 3px;
+    height: 3px;
+    left: 55%;
+    animation-duration: 28s;
+    animation-delay: 3s;
+}
+
+.p6 {
+    width: 6px;
+    height: 6px;
+    left: 65%;
+    animation-duration: 15s;
+    animation-delay: 6s;
+}
+
+.p7 {
+    width: 2px;
+    height: 2px;
+    left: 75%;
+    animation-duration: 35s;
+    animation-delay: 2s;
+}
+
+.p8 {
+    width: 4px;
+    height: 4px;
+    left: 85%;
+    animation-duration: 24s;
+    animation-delay: 7s;
+}
+
+.p9 {
+    width: 3px;
+    height: 3px;
+    left: 95%;
+    animation-duration: 27s;
+    animation-delay: 1s;
+}
+
+.p10 {
+    width: 5px;
+    height: 5px;
+    left: 10%;
+    animation-duration: 19s;
+    animation-delay: 8s;
+}
+
+.p11 {
+    width: 2px;
+    height: 2px;
+    left: 20%;
+    animation-duration: 32s;
+    animation-delay: 3s;
+}
+
+.p12 {
+    width: 4px;
+    height: 4px;
+    left: 30%;
+    animation-duration: 21s;
+    animation-delay: 9s;
+}
+
+.p13 {
+    width: 3px;
+    height: 3px;
+    left: 40%;
+    animation-duration: 26s;
+    animation-delay: 4s;
+}
+
+.p14 {
+    width: 5px;
+    height: 5px;
+    left: 50%;
+    animation-duration: 17s;
+    animation-delay: 10s;
+}
+
+.p15 {
+    width: 2px;
+    height: 2px;
+    left: 60%;
+    animation-duration: 31s;
+    animation-delay: 5s;
+}
+
+.p16 {
+    width: 4px;
+    height: 4px;
+    left: 70%;
+    animation-duration: 23s;
+    animation-delay: 11s;
+}
+
+.p17 {
+    width: 3px;
+    height: 3px;
+    left: 80%;
+    animation-duration: 29s;
+    animation-delay: 6s;
+}
+
+.p18 {
+    width: 5px;
+    height: 5px;
+    left: 90%;
+    animation-duration: 16s;
+    animation-delay: 12s;
+}
+
+.p19 {
+    width: 2px;
+    height: 2px;
+    left: 2%;
+    animation-duration: 34s;
+    animation-delay: 7s;
+}
+
+.gold-icon {
+    color: var(--gold-primary);
+    filter: drop-shadow(0 0 5px var(--gold-primary));
+}
+
+.sailpass-hero-bg-accent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150%;
+    height: 150%;
+    background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 60%);
+    z-index: 0;
+    pointer-events: none;
+}

@@ -1,0 +1,38 @@
+:root {
+  /* Color Scheme */
+  --dark-charcoal: #353535;
+  --teal: #3C6E71;
+  --white: #FFFFFF;
+  --light-gray: #D9D9D9;
+  --deep-blue: #284B63;
+
+  /* Legacy Colors (for backward compatibility) */
+  --primary-green: #1FA44C;
+  --secondary-red: #FF0D0F;
+  --accent-yellow: #FFFED0;
+  --light-mint: #E5F7EE;
+  --muted-teal: #3CA3AF;
+  --dark-navy: #111327;
+  --light-cream: #FFFCE5;
+
+  /* Text Colors */
+  --text-dark: #353535;
+  --text-light: #FFFFFF;
+  --text-accent: #3C6E71;
+
+  /* Background Colors */
+  --bg-dark: #353535;
+  --bg-light-gray: #D9D9D9;
+  --bg-white: #FFFFFF;
+  --bg-teal: #3C6E71;
+  --bg-deep-blue: #284B63;
+
+  /* Aliases for consistency */
+  --color-teal: var(--teal);
+  --color-blue: var(--deep-blue);
+  --color-white: var(--white);
+  --color-gray: var(--light-gray);
+  --color-charcoal: var(--dark-charcoal);
+  --color-grey-light: #f9f9f9;
+  /* Adding this as it appeared in blog.css */
+}

@@ -1,0 +1,211 @@
+.events-page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa;
+}
+
+.events-page-content {
+    flex: 1;
+}
+
+/* Hero Section */
+.events-page-hero {
+    position: relative;
+    height: 60vh;
+    min-height: 450px;
+    background-image: url('../assets/cruiseimagehero2.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 100px;
+}
+
+.events-page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(17, 19, 39, 0.7) 0%, rgba(40, 75, 99, 0.5) 100%);
+    z-index: 1;
+}
+
+.events-page-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 0 20px;
+    animation: fadeInDown 1s ease-out;
+}
+
+.events-page-subtitle {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #3c6e71;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px 20px;
+    border-radius: 4px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.events-page-title {
+    font-family: 'Quintessential', cursive;
+    font-size: 4rem;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.events-page-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Divider */
+.events-page-divider {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+}
+
+.divider-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Container */
+.events-page-main-container {
+    padding: 60px 0 100px;
+    background: #f8f9fa;
+}
+
+/* Override Recentevents component padding if needed */
+.events-page-main-container .events-section {
+    padding-top: 0;
+    background: transparent;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive Styles - Hero Section Only */
+@media (max-width: 768px) {
+    .events-page-hero {
+        height: 50vh;
+        min-height: 350px;
+        background-attachment: scroll;
+        margin-top: 70px;
+    }
+
+    .events-page-hero-content {
+        padding: 0 20px;
+        max-width: 100%;
+    }
+
+    .events-page-subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+        padding: 6px 16px;
+        margin-bottom: 18px;
+    }
+
+    .events-page-title {
+        font-size: 2.5rem;
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    .events-page-description {
+        font-size: 1rem;
+        line-height: 1.5;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .events-page-hero {
+        height: 45vh;
+        min-height: 300px;
+        margin-top: 60px;
+    }
+
+    .events-page-hero-content {
+        padding: 0 16px;
+    }
+
+    .events-page-subtitle {
+        font-size: 0.7rem;
+        letter-spacing: 1.5px;
+        padding: 5px 14px;
+        margin-bottom: 15px;
+    }
+
+    .events-page-title {
+        font-size: 2rem;
+        line-height: 1.15;
+        margin-bottom: 14px;
+    }
+
+    .events-page-description {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        padding: 0 8px;
+    }
+}
+
+@media (max-width: 375px) {
+    .events-page-hero {
+        height: 40vh;
+        min-height: 280px;
+        margin-top: 55px;
+    }
+
+    .events-page-hero-content {
+        padding: 0 14px;
+    }
+
+    .events-page-subtitle {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+        padding: 4px 12px;
+        margin-bottom: 12px;
+    }
+
+    .events-page-title {
+        font-size: 1.75rem;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+
+    .events-page-description {
+        font-size: 0.85rem;
+        line-height: 1.4;
+        padding: 0 6px;
+    }
+}

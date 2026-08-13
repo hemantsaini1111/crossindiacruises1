@@ -1,0 +1,40 @@
+/* Section Divider */
+.section-divider {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+    transform: translateY(40%);
+    pointer-events: none;
+    line-height: 0;
+}
+
+.section-divider img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Ensure sections permit positioning */
+.overlap-narrative,
+.filmstrip-itinerary,
+.voyage-privileges {
+    position: relative;
+}
+
+/* For Hero, allow external divider to overlap */
+.hero-sibling-divider {
+    position: relative;
+    z-index: 5;
+    margin-top: -6vw;
+    pointer-events: none;
+    line-height: 0;
+    width: 100%;
+}
+
+.hero-sibling-divider img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

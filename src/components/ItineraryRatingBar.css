@@ -1,0 +1,113 @@
+.itinerary-rating-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.itinerary-rating-bar--compact {
+    gap: 4px;
+}
+
+.itinerary-rating-bar--compact .itinerary-rating-bar__star-wrap {
+    width: 15px;
+    height: 15px;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.itinerary-rating-bar--compact .itinerary-rating-bar__value {
+    font-size: 0.8rem;
+}
+
+/* Detail overview: same scale as .overview-item h4 (parent sets font-size) */
+.voyage-overview-rating .itinerary-rating-bar--compact .itinerary-rating-bar__star-wrap {
+    width: 1em;
+    height: 1em;
+    font-size: 1em;
+}
+
+.voyage-overview-rating .itinerary-rating-bar--compact .itinerary-rating-bar__value {
+    font-size: 1em;
+    font-weight: 700;
+    font-family: inherit;
+}
+
+.itinerary-rating-bar__stars {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 3px;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.voyage-overview-rating .itinerary-rating-bar {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.itinerary-rating-bar__star-wrap {
+    position: relative;
+    display: block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    font-size: 18px;
+    line-height: 1;
+    overflow: hidden;
+    font-family: "Segoe UI Symbol", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}
+
+.itinerary-rating-bar__star {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.itinerary-rating-bar__star--empty {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: block;
+    color: rgba(0, 0, 0, 0.18);
+}
+
+.itinerary-rating-bar__star--full {
+    color: #c5a059;
+    z-index: 1;
+}
+
+/* Light-on-dark (overview strip) */
+.voyage-overview-rating .itinerary-rating-bar__star--empty {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.voyage-overview-rating .itinerary-rating-bar__star--full {
+    color: #e8d5a3;
+}
+
+.voyage-overview-rating .itinerary-rating-bar__value {
+    color: inherit;
+    font-family: inherit;
+}
+
+.voyage-overview-rating .itinerary-rating-bar__count {
+    color: inherit;
+}
+
+.itinerary-rating-bar__value {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: inherit;
+}
+
+.itinerary-rating-bar__count {
+    font-size: 0.75rem;
+    opacity: 0.85;
+    font-weight: 500;
+}

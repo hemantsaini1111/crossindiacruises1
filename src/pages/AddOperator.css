@@ -1,0 +1,112 @@
+.add-operator-page {
+    padding: 32px;
+    background-color: #f8fafc;
+    min-height: calc(100vh - 100px);
+    font-family: 'Inter', sans-serif;
+}
+
+.ao-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.ao-back-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #475569;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.ao-back-btn:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.ao-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.ao-form {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    max-width: 600px;
+}
+
+.ao-field {
+    margin-bottom: 20px;
+}
+
+.ao-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.ao-field input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.ao-field input:focus {
+    border-color: #3b82f6;
+}
+
+.ao-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    align-items: center;
+}
+
+.ao-save-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.ao-save-btn:hover {
+    background: #2563eb;
+}
+
+.ao-cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.ao-cancel-btn:hover {
+    background: #e2e8f0;
+}

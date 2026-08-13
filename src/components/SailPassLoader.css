@@ -1,0 +1,228 @@
+.sailpass-loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.loader-header-branding {
+    position: absolute;
+    top: 60px;
+    text-align: center;
+}
+
+.top-brand {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #0f172a;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.sub-brand {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #c5a059;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.progress-circle-wrapper {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-svg {
+    transform: rotate(-90deg);
+}
+
+.progress-track {
+    opacity: 0.1;
+}
+
+.progress-bar-circle {
+    filter: drop-shadow(0 0 8px rgba(197, 160, 89, 0.4));
+}
+
+.logo-center {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); */
+}
+
+.loader-logo {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+.loader-info {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.greeting-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #0f172a;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.percent-text {
+    font-family: 'Space Mono', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    color: #c5a059;
+    letter-spacing: 2px;
+}
+
+.loading-label {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* Add a subtle pulse animation to the logo */
+@keyframes logoPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(0.95);
+        opacity: 0.9;
+    }
+}
+
+.loader-logo {
+    animation: logoPulse 2s ease-in-out infinite;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .loader-header-branding {
+        top: 40px;
+    }
+
+    .top-brand {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .sub-brand {
+        font-size: 10px;
+    }
+
+    .progress-circle-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .progress-svg {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* Scaling the circle coordinates via CSS is tricky, so we rely on proportional scaling if possible, 
+       but for absolute precision, we'll keep the SVG size consistent or adjust in TSX.
+       Actually, scaling the wrapper works well with flex center. */
+
+    .logo-center {
+        width: 120px;
+        height: 120px;
+    }
+
+    .loader-logo {
+        width: 80px;
+    }
+
+    .greeting-text {
+        font-size: 32px;
+    }
+
+    .loader-container {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .loader-header-branding {
+        top: 30px;
+    }
+
+    .top-brand {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .progress-circle-wrapper {
+        width: 160px;
+        height: 160px;
+    }
+
+    .progress-svg {
+        width: 160px;
+        height: 160px;
+    }
+
+    .logo-center {
+        width: 100px;
+        height: 100px;
+    }
+
+    .loader-logo {
+        width: 65px;
+    }
+
+    .greeting-text {
+        font-size: 26px;
+    }
+
+    .percent-text {
+        font-size: 14px;
+    }
+
+    .loading-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .loader-container {
+        gap: 20px;
+    }
+}

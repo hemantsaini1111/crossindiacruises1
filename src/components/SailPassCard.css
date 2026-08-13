@@ -1,0 +1,172 @@
+.sailpass-card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.sailpass-card {
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 1.586 / 1; /* Credit card ratio */
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 2px solid #d4af37;
+    border-radius: 20px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.sailpass-card-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+.sailpass-card-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 20% 30%, #d4af37, transparent),
+        radial-gradient(2px 2px at 60% 70%, #d4af37, transparent),
+        radial-gradient(1px 1px at 50% 50%, #d4af37, transparent),
+        radial-gradient(1px 1px at 80% 10%, #d4af37, transparent);
+    background-size: 200% 200%;
+    opacity: 0.3;
+    animation: sailpass-card-particles 15s ease infinite;
+}
+
+@keyframes sailpass-card-particles {
+    0%, 100% { background-position: 0% 0%, 100% 100%, 50% 50%, 0% 100%; }
+    50% { background-position: 100% 0%, 0% 100%, 50% 50%, 100% 100%; }
+}
+
+.sailpass-card-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sailpass-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.sailpass-card-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.sailpass-card-tier {
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.sailpass-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.sailpass-card-member-name {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.sailpass-card-member-id {
+    font-size: 16px;
+    color: #d4af37;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.sailpass-card-validity {
+    font-size: 14px;
+    color: #e5e7eb;
+    margin-top: 8px;
+}
+
+.sailpass-card-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.sailpass-card-qr {
+    width: 80px;
+    height: 80px;
+    background: #ffffff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sailpass-card-qr-placeholder {
+    font-size: 12px;
+    color: #1a1a2e;
+    font-weight: 600;
+}
+
+.sailpass-card-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.sailpass-card-action-btn {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sailpass-card-action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+@media (max-width: 768px) {
+    .sailpass-card {
+        padding: 30px;
+    }
+
+    .sailpass-card-member-name {
+        font-size: 24px;
+    }
+
+    .sailpass-card-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .sailpass-card-action-btn {
+        width: 100%;
+    }
+}

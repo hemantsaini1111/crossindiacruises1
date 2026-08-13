@@ -1,0 +1,316 @@
+.admin-bookings-page {
+    padding: 24px;
+    background-color: #f8fafc;
+    min-height: calc(100vh - 100px);
+    font-family: 'Inter', sans-serif;
+}
+
+.ab-header {
+    margin-bottom: 32px;
+}
+
+.ab-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+}
+
+.ab-header p {
+    color: #64748b;
+    margin: 0;
+    font-size: 15px;
+}
+
+.ab-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.ab-search-wrapper {
+    position: relative;
+    width: 320px;
+}
+
+.ab-search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+}
+
+.ab-search-input {
+    width: 100%;
+    padding: 10px 12px 10px 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1e293b;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.ab-search-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.ab-filters {
+    display: flex;
+    gap: 12px;
+}
+
+.ab-filter-select {
+    padding: 8px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #475569;
+    background: white;
+    cursor: pointer;
+    outline: none;
+}
+
+.ab-table-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+.ab-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ab-table th {
+    background: #f8fafc;
+    padding: 16px 24px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.ab-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+    font-size: 14px;
+}
+
+.ab-table tr:last-child td {
+    border-bottom: none;
+}
+
+.ab-table tr:hover {
+    background-color: #f8fafc;
+}
+
+.ab-booking-ref {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 600;
+    color: #3b82f6;
+    background: rgba(59, 130, 246, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.ab-customer-name {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.ab-customer-meta {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.ab-status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.ab-status-confirmed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.ab-status-pending {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.ab-status-cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.ab-status-completed {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.ab-payment-status {
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ab-payment-paid {
+    color: #166534;
+}
+
+.ab-payment-pending {
+    color: #ca8a04;
+}
+
+.ab-amount {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.ab-payment-method {
+    display: flex;
+    align-items: center;
+}
+
+.ab-badge-online {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #bae6fd;
+}
+
+.ab-badge-cash {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+}
+
+.ab-actions button {
+    padding: 6px;
+    color: #64748b;
+    border-radius: 6px;
+    transition: all 0.2s;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.ab-actions button:hover {
+    background: #f1f5f9;
+    color: #3b82f6;
+}
+
+.ab-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 0;
+    color: #64748b;
+    gap: 16px;
+}
+
+.ab-empty {
+    text-align: center;
+    padding: 48px;
+    color: #64748b;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+    .ab-table-container {
+        background: transparent;
+        box-shadow: none;
+        border: none;
+        overflow: visible;
+    }
+
+    .ab-table,
+    .ab-table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    .ab-table thead {
+        display: none;
+    }
+
+    .ab-table tr {
+        display: flex;
+        flex-direction: column;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        margin-bottom: 16px;
+        padding: 16px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .ab-table tr:hover {
+        background-color: white;
+    }
+
+    .ab-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0;
+        border-bottom: 1px solid #f1f5f9;
+        text-align: right;
+        width: 100%;
+    }
+
+    .ab-table td:last-child {
+        border-bottom: none;
+        padding-top: 16px;
+        justify-content: flex-end;
+    }
+
+    .ab-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        font-size: 13px;
+        color: #64748b;
+        text-align: left;
+        margin-right: 16px;
+    }
+
+    .ab-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ab-search-wrapper {
+        width: 100%;
+    }
+}

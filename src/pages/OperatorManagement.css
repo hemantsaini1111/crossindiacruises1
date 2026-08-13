@@ -1,0 +1,303 @@
+.operator-management {
+    padding: 24px;
+    background-color: #f8fafc;
+    min-height: calc(100vh - 100px);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header & Controls */
+.om-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 32px;
+}
+
+.om-title h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+}
+
+.om-title p {
+    color: #64748b;
+    margin: 0;
+    font-size: 15px;
+}
+
+.om-controls {
+    display: flex;
+    gap: 16px;
+}
+
+.om-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.om-search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.om-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.om-filter select {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #475569;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Table Styling */
+.om-table-container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    overflow: visible;
+    /* Needed for dropdowns */
+}
+
+.om-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.om-table th {
+    text-align: left;
+    padding: 18px 24px;
+    background: #f8fafc;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.om-table td {
+    padding: 20px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.om-table tr:hover {
+    background-color: #fbfcfe;
+}
+
+/* Operator Info Column */
+.om-operator-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.om-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.om-biz-name {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.om-email {
+    font-size: 13px;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 2px;
+}
+
+/* Badges & Details */
+.om-details {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.om-cruise-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: #f0fdfa;
+    color: #0d9488;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.om-date {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Status Pills */
+.om-status-pill {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-approved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-pending {
+    background: #fef9c3;
+    color: #854d0e;
+}
+
+.status-suspended {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Action Buttons & Dropdowns */
+.om-actions-cell {
+    position: relative;
+}
+
+.om-action-group {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.om-icon-btn {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.om-icon-btn:hover {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.om-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e2e8f0;
+    z-index: 50;
+    padding: 8px;
+    overflow: hidden;
+}
+
+.om-dropdown-menu button {
+    width: 100%;
+    text-align: left;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.om-dropdown-menu button:hover {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+.om-dropdown-menu button.text-red {
+    color: #ef4444;
+}
+
+.om-divider {
+    height: 1px;
+    background: #f1f5f9;
+    margin: 6px 0;
+}
+
+/* Empty State */
+.om-empty-state {
+    padding: 80px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.om-empty-state h3 {
+    margin: 8px 0 4px 0;
+    color: #1e293b;
+}
+
+.om-empty-state p {
+    color: #64748b;
+    max-width: 300px;
+}
+
+@media (max-width: 1024px) {
+    .om-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .om-controls {
+        width: 100%;
+    }
+
+    .om-search-bar {
+        flex: 1;
+    }
+}

@@ -1,0 +1,712 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@100;300;400;500;700;900&display=swap');
+
+:root {
+    --brand-gold: #c5a059;
+    --brand-dark: #1a1a1a;
+    --brand-light: #fdfbf7;
+    --brand-border: rgba(197, 160, 89, 0.2);
+    --brand-serif: 'Playfair Display', serif;
+    --brand-sans: 'Outfit', sans-serif;
+}
+
+.dd-studio-root-v3 {
+    background-color: var(--brand-light);
+    color: var(--brand-dark);
+    font-family: var(--brand-sans);
+    min-height: 100vh;
+}
+
+/* --- THE REGAL LEDGER HERO (REFINED SCALE) --- */
+.dd-anthology-header {
+    height: 95vh;
+    display: flex;
+    background: var(--brand-light);
+    border-bottom: 1px solid var(--brand-border);
+    position: relative;
+    overflow: hidden;
+}
+
+.anthology-bg-layer {
+    flex: 0 0 48%;
+    position: relative;
+    height: 100%;
+}
+
+.anthology-bg-layer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0.85);
+}
+
+.anthology-header-inner {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 8% 30px;
+    z-index: 10;
+}
+
+.anthology-hero-badge {
+    color: var(--brand-gold);
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.anthology-hero-badge::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--brand-border);
+}
+
+.anthology-title {
+    font-family: var(--brand-serif);
+    font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 1.8rem;
+    color: var(--brand-dark);
+}
+
+.anthology-title i {
+    font-weight: 400;
+}
+
+.anthology-hero-meta {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 3.5rem;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.meta-item .m-label {
+    font-size: 0.55rem;
+    letter-spacing: 0.15em;
+    color: var(--brand-gold);
+    text-transform: uppercase;
+}
+
+.meta-item .m-val {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--brand-dark);
+}
+
+.anthology-desc {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: #666;
+    max-width: 450px;
+    margin-bottom: 4rem;
+    font-weight: 400;
+}
+
+/* --- INTEGRATED WORKSTATION SEARCH --- */
+.anthology-toolbar-floating {
+    display: flex;
+    background: #fff;
+    padding: 3px;
+    border-radius: 4px;
+    border: 1px solid var(--brand-border);
+    width: 100%;
+    max-width: 550px;
+}
+
+.toolbar-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 12px;
+}
+
+.toolbar-search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    font-family: var(--brand-sans);
+    color: var(--brand-dark);
+    width: 100%;
+}
+
+.toolbar-filter-btn {
+    background: var(--brand-dark);
+    color: #fff;
+    border: none;
+    padding: 15px 35px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 2px;
+}
+
+.toolbar-filter-btn:hover {
+    background: var(--brand-gold);
+}
+
+
+/* --- HERO FOOTER --- */
+.anthology-hero-footer {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+}
+
+.scroll-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: var(--brand-dark);
+}
+
+.scroll-indicator span {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    font-weight: 700;
+}
+
+.mouse {
+    width: 22px;
+    height: 35px;
+    border: 2px solid var(--brand-gold);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.wheel {
+    width: 3px;
+    height: 8px;
+    background: var(--brand-gold);
+    border-radius: 2px;
+    animation: scroll-wheel 2s infinite ease-in-out;
+}
+
+@keyframes scroll-wheel {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateY(5px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+}
+
+/* --- REFINED SEARCH --- */
+.anthology-toolbar-floating {
+    display: inline-flex;
+    background: #fff;
+    padding: 6px;
+    border-radius: 4px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+}
+
+.toolbar-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 12px;
+}
+
+.toolbar-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-family: var(--brand-sans);
+    font-size: 1rem;
+    color: var(--brand-dark);
+}
+
+.toolbar-filter-btn {
+    background: var(--brand-dark);
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 2px;
+    font-family: var(--brand-sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toolbar-filter-btn:hover {
+    background: var(--brand-gold);
+}
+
+/* --- EXHIBIT GALLERY --- */
+.dd-exhibit-v5 {
+    padding: 100px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.exhibit-meta-bar {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--brand-border);
+    margin-bottom: 60px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--brand-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.exhibit-grid-v5 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 40px 30px;
+}
+
+/* --- TECHNICAL EXHIBIT CARD --- */
+.exhibit-item-v5 {
+    position: relative;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--brand-border);
+}
+
+.exhibit-card-v5 {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+    /* Fill the grid cell height */
+}
+
+.card-visual-v5 {
+    position: relative;
+    aspect-ratio: 3/2;
+    overflow: hidden;
+    background: #fdfbf7;
+    border: 1px solid var(--brand-border);
+    padding: 8px;
+}
+
+.arch-portal-v5 {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.arch-portal-v5::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.arch-portal-v5 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.exhibit-card-v5:hover img {
+    transform: scale(1.1);
+}
+
+.visual-serial {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    font-size: 0.55rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: #fff;
+    background: var(--brand-dark);
+    padding: 4px 10px;
+    text-transform: uppercase;
+}
+
+.card-body-v5 {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1;
+    /* Occupy remaining space to push footer down */
+}
+
+.card-title-v5 {
+    font-family: var(--brand-serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--brand-dark);
+    margin: 0;
+}
+
+.dd-card-rating-bar {
+    margin-top: 2px;
+}
+
+.body-top-v5 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--brand-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.body-top-v5 span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.body-top-v5 span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.8;
+}
+
+.card-footer-v5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-top: 10px;
+    border-top: 1px solid rgba(197, 160, 89, 0.1);
+    margin-top: auto;
+    /* Force alignment to bottom */
+}
+
+.footer-fare-v5 {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.footer-fare-v5 .f-label {
+    font-size: 0.55rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.footer-fare-v5 .f-val {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.footer-action-v5 {
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--brand-gold);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s;
+}
+
+.exhibit-card-v5:hover .footer-action-v5 {
+    gap: 12px;
+}
+
+/* --- ROYAL FILTER DRAWER --- */
+.studio-refine-drawer-v3 {
+    background: #fff;
+    border-bottom: 2px solid var(--brand-gold);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.drawer-inner-v3 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 5%;
+}
+
+.drawer-grid-v3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.drawer-col-v3 label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--brand-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 25px;
+    display: block;
+    position: relative;
+    padding-left: 15px;
+}
+
+.drawer-col-v3 label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    background: var(--brand-gold);
+}
+
+.drawer-pills-v3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.drawer-pills-v3 button {
+    background: #f8f8f8;
+    border: 1px solid #eee;
+    padding: 10px 18px;
+    font-family: var(--brand-sans);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 0;
+}
+
+.drawer-pills-v3 button.active {
+    background: var(--brand-gold);
+    color: #fff;
+    border-color: var(--brand-gold);
+}
+
+.studio-range-v3 {
+    width: 100%;
+    accent-color: var(--brand-gold);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1024px) {
+    .dd-anthology-header {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .anthology-bg-layer {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 400px;
+    }
+
+    .anthology-header-inner {
+        padding: 60px 5%;
+        text-align: center;
+    }
+
+    .anthology-hero-badge {
+        justify-content: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .anthology-title {
+        font-size: 2.8rem;
+    }
+
+    .anthology-hero-meta {
+        justify-content: center;
+        margin-bottom: 2.5rem;
+    }
+
+    .anthology-desc {
+        margin: 0 auto 3rem;
+    }
+
+    .anthology-toolbar-floating {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .dd-anthology-header {
+        padding-top: 0;
+        /* Removed gap from image top */
+    }
+
+    .anthology-bg-layer {
+        height: 300px;
+    }
+
+    .anthology-title {
+        font-size: 2rem;
+    }
+
+    .anthology-hero-meta {
+        gap: 20px;
+    }
+
+    .meta-item .m-val {
+        font-size: 0.75rem;
+    }
+
+    .anthology-toolbar-floating {
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+        padding: 0;
+        gap: 15px;
+    }
+
+    .toolbar-search {
+        background: #fff;
+        padding: 15px 20px;
+        border-radius: 4px;
+        border: 1px solid var(--brand-border);
+    }
+
+    .toolbar-filter-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 15px;
+        border-radius: 4px;
+    }
+
+    .dd-exhibit-v5 {
+        padding: 40px 10px;
+    }
+
+    .exhibit-meta-bar {
+        margin-bottom: 30px;
+        font-size: 0.7rem;
+    }
+
+    .exhibit-grid-v5 {
+        grid-template-columns: repeat(2, 1fr);
+        /* Premium 2-column layout */
+        gap: 15px 10px;
+    }
+
+    .exhibit-item-v5 {
+        padding-bottom: 10px;
+    }
+
+    .exhibit-card-v5 {
+        gap: 12px;
+    }
+
+    .card-visual-v5 {
+        padding: 4px;
+    }
+
+    .visual-serial {
+        font-size: 0.45rem;
+        padding: 2px 6px;
+        top: 10px;
+        right: 10px;
+    }
+
+    .card-title-v5 {
+        font-size: 1rem;
+    }
+
+    .body-top-v5 {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 0.55rem;
+        gap: 6px;
+    }
+
+    .body-top-v5 span:nth-child(2) {
+        display: block;
+        /* Ensure the | is visible but compact */
+        opacity: 0.3;
+    }
+
+    .footer-fare-v5 .f-val {
+        font-size: 0.85rem;
+    }
+
+    .footer-action-v5 {
+        font-size: 0.55rem;
+    }
+
+    .drawer-inner-v3 {
+        padding: 30px 20px;
+    }
+
+    .drawer-grid-v3 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .drawer-col-v3 label {
+        font-size: 0.7rem;
+        margin-bottom: 15px;
+    }
+
+    .drawer-pills-v3 button {
+        padding: 8px 12px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .anthology-title {
+        font-size: 1.6rem;
+    }
+
+    .anthology-bg-layer {
+        height: 250px;
+    }
+
+    .exhibit-grid-v5 {
+        gap: 12px 6px;
+    }
+
+    .card-title-v5 {
+        font-size: 0.9rem;
+    }
+}

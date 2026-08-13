@@ -1,0 +1,33 @@
+.contact {
+  padding: 5rem 2rem;
+  background-color: #E5F7EE;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-family: 'Quintessential', cursive;
+  font-size: 3rem;
+  color: #111327;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 400;
+}
+
+.contact-title span {
+  color: #1FA44C;
+}
+
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

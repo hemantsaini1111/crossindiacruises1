@@ -1,0 +1,438 @@
+.authcard-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: var(--bg-teal);
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+@media (min-width: 640px) {
+  .authcard-page {
+    padding: 2rem;
+  }
+}
+
+.authcard-shell {
+  width: 100%;
+  max-width: 72rem;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  min-height: 720px;
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .authcard-shell {
+    flex-direction: row;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+}
+
+.authcard-left {
+  width: 100%;
+  background: #fff;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .authcard-left {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .authcard-left {
+    padding: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .authcard-left {
+    width: 45%;
+  }
+}
+
+.authcard-brand {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.authcard-logoWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.authcard-logo {
+  height: 48px;
+  width: auto;
+}
+
+.authcard-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-dark);
+  font-size: 2rem;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .authcard-title {
+    font-size: 2.25rem;
+  }
+}
+
+.authcard-tagline {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.authcard-tabs {
+  display: flex;
+  width: 100%;
+  padding: 0.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  margin-bottom: 2.5rem;
+  gap: 0.25rem;
+}
+
+.authcard-tab {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 0.75rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  color: #4b5563;
+}
+
+.authcard-tab:hover {
+  background: #f9fafb;
+}
+
+.authcard-tabActive {
+  background: #000;
+  color: #fff;
+}
+
+.authcard-tabActive:hover {
+  background: #000;
+  color: #fff;
+}
+
+.authcard-heading {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.5rem;
+}
+
+.authcard-subheading {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 0 0 1.5rem;
+}
+
+.authcard-socialRow {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.authcard-socialBtn {
+  width: 100%;
+  border: 1px solid var(--light-gray);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  background: #fff;
+  color: #374151;
+  font-weight: 700;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.authcard-socialBtn:hover {
+  background: #f9fafb;
+}
+
+.authcard-socialBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.authcard-divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.authcard-dividerLine {
+  height: 1px;
+  background: #e5e7eb;
+  flex: 1;
+}
+
+.authcard-dividerText {
+  padding: 0 1rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.authcard-error {
+  margin-bottom: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #b91c1c;
+}
+
+.authcard-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.authcard-field {
+  position: relative;
+}
+
+.authcard-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--light-gray);
+  padding: 1.05rem 1rem 0.85rem;
+  font-size: 1rem;
+  color: #111827;
+  outline: none;
+  background: transparent;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.authcard-input:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 2px rgba(60, 110, 113, 0.25);
+}
+
+.authcard-label {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.55rem;
+  padding: 0 0.25rem;
+  background: #fff;
+  color: #6b7280;
+  font-size: 0.875rem;
+  pointer-events: none;
+  transform-origin: 0 0;
+  transform: translateY(0) scale(1);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+/* float label when focused or has content */
+.authcard-field:focus-within .authcard-label,
+.authcard-field.authcard-hasValue .authcard-label {
+  transform: translateY(-1.1rem) scale(0.8);
+  color: var(--teal);
+}
+
+.authcard-passToggle {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.authcard-passToggle:hover {
+  color: #374151;
+}
+
+.authcard-passToggle:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.authcard-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.authcard-link {
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.authcard-link:hover {
+  text-decoration: underline;
+}
+
+.authcard-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.authcard-check input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.authcard-checkBox {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.authcard-check input:checked + .authcard-checkBox {
+  background: #000;
+  border-color: #000;
+}
+
+.authcard-checkMark {
+  width: 12px;
+  height: 12px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  color: #fff;
+}
+
+.authcard-check input:checked + .authcard-checkBox .authcard-checkMark {
+  opacity: 1;
+}
+
+.authcard-checkText {
+  font-size: 0.875rem;
+  color: #4b5563;
+  font-weight: 600;
+  user-select: none;
+}
+
+.authcard-submit {
+  width: 100%;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-weight: 800;
+  font-size: 1rem;
+  color: #fff;
+  background: var(--deep-blue);
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+
+.authcard-submit:hover {
+  filter: brightness(1.08);
+  background: var(--deep-blue);
+  color: #fff;
+}
+
+.authcard-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.authcard-submitInner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: inherit;
+}
+
+.authcard-spinner {
+  animation: authcard-spin 1s linear infinite;
+}
+
+@keyframes authcard-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.authcard-right {
+  display: none;
+  position: relative;
+  overflow: hidden;
+  background: #f3f4f6;
+}
+
+@media (min-width: 1024px) {
+  .authcard-right {
+    display: block;
+    width: 55%;
+  }
+}
+
+.authcard-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.authcard-right:hover .authcard-image {
+  transform: scale(1.05);
+}
+
+.authcard-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent, rgba(0, 0, 0, 0.1));
+}
+

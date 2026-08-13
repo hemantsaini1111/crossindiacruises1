@@ -1,0 +1,291 @@
+/* SailPassTerms.css */
+.sailpass-terms-root {
+    background-color: #ffffff;
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    color: #1e293b;
+    -webkit-font-smoothing: antialiased;
+}
+
+.sp-terms-hero {
+    position: relative;
+    padding: 100px 24px 64px;
+    margin-top: 80px;
+    background: linear-gradient(180deg, #f5eed6 0%, #ffffff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.sp-terms-hero-overlay {
+    display: none;
+}
+
+.sp-terms-hero-text {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.sp-terms-icon-wrapper {
+    display: none;
+}
+
+.sp-terms-pre-title {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #c9a227;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.sp-terms-main-title {
+    font-family: 'Quintessential', cursive;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    margin: 0;
+    color: #1e3a5f;
+    line-height: 1.15;
+}
+
+.sp-terms-title-underline {
+    width: 64px;
+    height: 2px;
+    background: #c9a227;
+    margin: 24px auto 0;
+}
+
+.sp-terms-doc-title {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.75rem;
+    color: #1e3a5f;
+    margin: 0 0 20px;
+    font-weight: 400;
+}
+
+.sp-terms-example-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #64748b;
+    margin: 8px 0 4px;
+}
+
+.sp-terms-list-nested {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.sp-terms-article-content a {
+    color: #c9a227;
+    text-decoration: underline;
+}
+
+.sp-terms-summary {
+    margin-top: 64px;
+    padding: 36px 32px;
+    background: #f5eed6;
+    border: 1px solid rgba(201, 162, 39, 0.25);
+    border-radius: 8px;
+}
+
+.sp-terms-summary h3 {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.5rem;
+    color: #1e3a5f;
+    margin: 0 0 20px;
+    font-weight: 400;
+}
+
+.sp-terms-summary-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sp-terms-summary-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 12px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.sp-terms-summary-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #c9a227;
+    font-weight: 700;
+}
+
+.sp-terms-note {
+    margin-top: 32px;
+    padding: 28px 32px;
+    background: #f7f8fa;
+    border-left: 3px solid #c9a227;
+    border-radius: 0 8px 8px 0;
+}
+
+.sp-terms-note p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: #64748b;
+}
+
+.sp-terms-back {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.sp-terms-back-link {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c9a227;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+}
+
+.sp-terms-back-link:hover {
+    background: #b8921f;
+}
+
+/* Content Area */
+.sp-terms-section {
+    padding: 120px 0;
+    background: #fff;
+}
+
+.sp-terms-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.sp-terms-intro {
+    margin-bottom: 80px;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 60px;
+}
+
+.sp-terms-last-updated {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.sp-terms-intro-text {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #334155;
+    font-weight: 300;
+}
+
+/* Articles */
+.sp-terms-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.sp-terms-article {
+    position: relative;
+}
+
+.sp-terms-article-title {
+    font-family: 'Quintessential', cursive;
+    font-size: 1.65rem;
+    color: #1e3a5f;
+    margin-bottom: 20px;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.sp-terms-article-content p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.sp-terms-list {
+    list-style: none;
+    padding: 0;
+    margin: 28px 0;
+}
+
+.sp-terms-list li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #475569;
+}
+
+.sp-terms-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 10px;
+    height: 2px;
+    background: #D4AF37;
+    border-radius: 2px;
+}
+
+.sp-terms-highlight-box {
+    background: #fbf9f1;
+    border-left: 4px solid #D4AF37;
+    padding: 35px;
+    margin-top: 50px;
+    border-radius: 0 8px 8px 0;
+}
+
+.sp-terms-highlight-box h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 14px;
+    letter-spacing: 0.01em;
+}
+
+.sp-terms-highlight-box p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #64748b;
+    margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+    .sp-terms-section {
+        padding: 80px 0;
+    }
+
+    .sp-terms-article-title {
+        font-size: 1.8rem;
+    }
+
+    .sp-terms-hero {
+        height: 40vh;
+        min-height: 350px;
+    }
+
+    .sp-terms-intro-text {
+        font-size: 1.1rem;
+    }
+}

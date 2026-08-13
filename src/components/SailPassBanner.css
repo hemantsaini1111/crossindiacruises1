@@ -1,0 +1,86 @@
+.sailpass-banner {
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2);
+}
+
+.sailpass-banner-member {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 1px solid #d4af37;
+}
+
+.sailpass-banner-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.sailpass-banner-icon {
+    color: #d4af37;
+    flex-shrink: 0;
+}
+
+.sailpass-banner-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sailpass-banner-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #1a1a2e;
+    text-transform: uppercase;
+}
+
+.sailpass-banner-member .sailpass-banner-label {
+    color: #d4af37;
+}
+
+.sailpass-banner-message {
+    font-size: 14px;
+    color: #1a1a2e;
+    line-height: 1.5;
+}
+
+.sailpass-banner-member .sailpass-banner-message {
+    color: #ffffff;
+}
+
+.sailpass-banner-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #1a1a2e;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.sailpass-banner-link:hover {
+    background: #ffffff;
+    transform: translateX(2px);
+}
+
+@media (max-width: 768px) {
+    .sailpass-banner-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .sailpass-banner-link {
+        width: 100%;
+        justify-content: center;
+    }
+}
